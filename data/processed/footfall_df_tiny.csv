@@ -1,0 +1,2557 @@
+Date,region,site_type,footfall_index
+2024-07-07,East (England),District or Local Centre,103.665416971063
+2024-07-07,East (England),Retail Parks,98.6331551532089
+2024-07-07,East (England),Town and City Centres,97.3419072269368
+2024-07-07,East Midlands (England),District or Local Centre,105.251730206428
+2024-07-07,East Midlands (England),Retail Parks,95.2738374236272
+2024-07-07,East Midlands (England),Town and City Centres,94.1511125989773
+2024-07-07,London,District or Local Centre,108.47582464465
+2024-07-07,London,Retail Parks,101.642588617849
+2024-07-07,London,Town and City Centres,104.098887694772
+2024-07-07,North East (England),District or Local Centre,97.6299584139403
+2024-07-07,North East (England),Retail Parks,97.4014147610132
+2024-07-07,North East (England),Town and City Centres,95.2343320392633
+2024-07-07,North West (England),District or Local Centre,101.795693338021
+2024-07-07,North West (England),Retail Parks,94.8169967058846
+2024-07-07,North West (England),Town and City Centres,92.0731054277514
+2024-07-07,Northern Ireland,District or Local Centre,110.558834520074
+2024-07-07,Northern Ireland,Retail Parks,117.668542590102
+2024-07-07,Northern Ireland,Town and City Centres,106.825010302326
+2024-07-07,Scotland,District or Local Centre,98.0404544442835
+2024-07-07,Scotland,Retail Parks,94.8654348788604
+2024-07-07,Scotland,Town and City Centres,94.8207269991548
+2024-07-07,South East (England),District or Local Centre,105.238918970655
+2024-07-07,South East (England),Retail Parks,100.995809611492
+2024-07-07,South East (England),Town and City Centres,98.4540053351888
+2024-07-07,South West (England),District or Local Centre,100.924831368339
+2024-07-07,South West (England),Retail Parks,97.4659003315503
+2024-07-07,South West (England),Town and City Centres,95.6628196597399
+2024-07-07,Wales,District or Local Centre,104.055422595437
+2024-07-07,Wales,Retail Parks,98.8579460255191
+2024-07-07,Wales,Town and City Centres,93.8062655719799
+2024-07-07,West Midlands (England),District or Local Centre,97.7300925268859
+2024-07-07,West Midlands (England),Retail Parks,99.4431113813212
+2024-07-07,West Midlands (England),Town and City Centres,94.902561295795
+2024-07-07,Yorkshire and The Humber,District or Local Centre,99.6460078058003
+2024-07-07,Yorkshire and The Humber,Retail Parks,91.2947480034702
+2024-07-07,Yorkshire and The Humber,Town and City Centres,88.4967674511691
+2024-07-14,East (England),District or Local Centre,107.619664375112
+2024-07-14,East (England),Retail Parks,100.297414098601
+2024-07-14,East (England),Town and City Centres,100.736346747174
+2024-07-14,East Midlands (England),District or Local Centre,106.344434879046
+2024-07-14,East Midlands (England),Retail Parks,94.5631763091669
+2024-07-14,East Midlands (England),Town and City Centres,94.8824485692723
+2024-07-14,London,District or Local Centre,113.829495097536
+2024-07-14,London,Retail Parks,107.098579626296
+2024-07-14,London,Town and City Centres,109.224436326201
+2024-07-14,North East (England),District or Local Centre,100.769872014907
+2024-07-14,North East (England),Retail Parks,100.218916418367
+2024-07-14,North East (England),Town and City Centres,97.9220792049866
+2024-07-14,North West (England),District or Local Centre,105.236930117555
+2024-07-14,North West (England),Retail Parks,97.5606238226001
+2024-07-14,North West (England),Town and City Centres,99.0369168487341
+2024-07-14,Northern Ireland,District or Local Centre,100.387503647244
+2024-07-14,Northern Ireland,Retail Parks,116.036101842168
+2024-07-14,Northern Ireland,Town and City Centres,101.195069868505
+2024-07-14,Scotland,District or Local Centre,102.031761336079
+2024-07-14,Scotland,Retail Parks,92.5611886863416
+2024-07-14,Scotland,Town and City Centres,100.891068658771
+2024-07-14,South East (England),District or Local Centre,107.468988882023
+2024-07-14,South East (England),Retail Parks,102.560717759169
+2024-07-14,South East (England),Town and City Centres,99.6331922645165
+2024-07-14,South West (England),District or Local Centre,103.608965744195
+2024-07-14,South West (England),Retail Parks,96.3584425791399
+2024-07-14,South West (England),Town and City Centres,96.5770952651862
+2024-07-14,Wales,District or Local Centre,106.749833915671
+2024-07-14,Wales,Retail Parks,96.7046046269434
+2024-07-14,Wales,Town and City Centres,94.4000145904196
+2024-07-14,West Midlands (England),District or Local Centre,98.0780412319215
+2024-07-14,West Midlands (England),Retail Parks,97.8134567026294
+2024-07-14,West Midlands (England),Town and City Centres,95.5052091158144
+2024-07-14,Yorkshire and The Humber,District or Local Centre,101.119854978533
+2024-07-14,Yorkshire and The Humber,Retail Parks,92.8470488097208
+2024-07-14,Yorkshire and The Humber,Town and City Centres,91.1954901621803
+2024-07-21,East (England),District or Local Centre,107.767290800867
+2024-07-21,East (England),Retail Parks,97.1622722472133
+2024-07-21,East (England),Town and City Centres,99.7434308276107
+2024-07-21,East Midlands (England),District or Local Centre,109.773829723091
+2024-07-21,East Midlands (England),Retail Parks,94.3236276188993
+2024-07-21,East Midlands (England),Town and City Centres,96.0507371019924
+2024-07-21,London,District or Local Centre,110.089720199055
+2024-07-21,London,Retail Parks,103.515828880217
+2024-07-21,London,Town and City Centres,106.18461020159
+2024-07-21,North East (England),District or Local Centre,101.156627115883
+2024-07-21,North East (England),Retail Parks,92.8099980330305
+2024-07-21,North East (England),Town and City Centres,97.168028239044
+2024-07-21,North West (England),District or Local Centre,105.217865762324
+2024-07-21,North West (England),Retail Parks,99.1535942396651
+2024-07-21,North West (England),Town and City Centres,97.4604271087692
+2024-07-21,Northern Ireland,District or Local Centre,105.90060045149
+2024-07-21,Northern Ireland,Retail Parks,119.112837624716
+2024-07-21,Northern Ireland,Town and City Centres,99.6710748136216
+2024-07-21,Scotland,District or Local Centre,104.635611613231
+2024-07-21,Scotland,Retail Parks,95.0206382381086
+2024-07-21,Scotland,Town and City Centres,99.547853531612
+2024-07-21,South East (England),District or Local Centre,109.198827256848
+2024-07-21,South East (England),Retail Parks,102.464814952714
+2024-07-21,South East (England),Town and City Centres,100.40721601032
+2024-07-21,South West (England),District or Local Centre,106.036636595782
+2024-07-21,South West (England),Retail Parks,98.5774801351483
+2024-07-21,South West (England),Town and City Centres,99.9776858856191
+2024-07-21,Wales,District or Local Centre,110.169734941456
+2024-07-21,Wales,Retail Parks,101.115039327844
+2024-07-21,Wales,Town and City Centres,101.682052466743
+2024-07-21,West Midlands (England),District or Local Centre,101.749488705075
+2024-07-21,West Midlands (England),Retail Parks,102.572911757617
+2024-07-21,West Midlands (England),Town and City Centres,97.4267874402406
+2024-07-21,Yorkshire and The Humber,District or Local Centre,103.842545290906
+2024-07-21,Yorkshire and The Humber,Retail Parks,90.7500331921379
+2024-07-21,Yorkshire and The Humber,Town and City Centres,93.3720678500396
+2024-07-28,East (England),District or Local Centre,105.433366069828
+2024-07-28,East (England),Retail Parks,98.6226550967712
+2024-07-28,East (England),Town and City Centres,101.507108555042
+2024-07-28,East Midlands (England),District or Local Centre,106.783040439868
+2024-07-28,East Midlands (England),Retail Parks,97.7997452798927
+2024-07-28,East Midlands (England),Town and City Centres,96.9995761852095
+2024-07-28,London,District or Local Centre,107.813363485494
+2024-07-28,London,Retail Parks,103.78752021598
+2024-07-28,London,Town and City Centres,106.370318485337
+2024-07-28,North East (England),District or Local Centre,99.5344702404209
+2024-07-28,North East (England),Retail Parks,98.5870602548318
+2024-07-28,North East (England),Town and City Centres,99.6466826696697
+2024-07-28,North West (England),District or Local Centre,102.408648556816
+2024-07-28,North West (England),Retail Parks,98.8627248928872
+2024-07-28,North West (England),Town and City Centres,100.226513301632
+2024-07-28,Northern Ireland,District or Local Centre,85.0255690979918
+2024-07-28,Northern Ireland,Retail Parks,95.3677418640813
+2024-07-28,Northern Ireland,Town and City Centres,82.2268010339789
+2024-07-28,Scotland,District or Local Centre,104.907757218905
+2024-07-28,Scotland,Retail Parks,95.864258951568
+2024-07-28,Scotland,Town and City Centres,97.693358626055
+2024-07-28,South East (England),District or Local Centre,107.623815750397
+2024-07-28,South East (England),Retail Parks,103.802941169834
+2024-07-28,South East (England),Town and City Centres,102.092262679717
+2024-07-28,South West (England),District or Local Centre,104.551170448048
+2024-07-28,South West (England),Retail Parks,101.192234605169
+2024-07-28,South West (England),Town and City Centres,101.983141787099
+2024-07-28,Wales,District or Local Centre,107.120454454905
+2024-07-28,Wales,Retail Parks,101.39105854348
+2024-07-28,Wales,Town and City Centres,97.769996220676
+2024-07-28,West Midlands (England),District or Local Centre,98.8668121685249
+2024-07-28,West Midlands (England),Retail Parks,103.169192691376
+2024-07-28,West Midlands (England),Town and City Centres,99.7582173541292
+2024-07-28,Yorkshire and The Humber,District or Local Centre,101.135775075214
+2024-07-28,Yorkshire and The Humber,Retail Parks,93.7709724296099
+2024-07-28,Yorkshire and The Humber,Town and City Centres,95.664677765266
+2024-08-04,East (England),District or Local Centre,103.513776533732
+2024-08-04,East (England),Retail Parks,100.185413496598
+2024-08-04,East (England),Town and City Centres,101.507485087435
+2024-08-04,East Midlands (England),District or Local Centre,104.520902330269
+2024-08-04,East Midlands (England),Retail Parks,99.2370374214979
+2024-08-04,East Midlands (England),Town and City Centres,97.1494441019433
+2024-08-04,London,District or Local Centre,100.835748475789
+2024-08-04,London,Retail Parks,97.3970540079477
+2024-08-04,London,Town and City Centres,102.424782136873
+2024-08-04,North East (England),District or Local Centre,96.9553119903572
+2024-08-04,North East (England),Retail Parks,96.2977263289793
+2024-08-04,North East (England),Town and City Centres,98.2423039055889
+2024-08-04,North West (England),District or Local Centre,97.9099433643857
+2024-08-04,North West (England),Retail Parks,95.7673301639526
+2024-08-04,North West (England),Town and City Centres,98.5541704151137
+2024-08-04,Northern Ireland,District or Local Centre,69.8888678443638
+2024-08-04,Northern Ireland,Retail Parks,90.2601391171539
+2024-08-04,Northern Ireland,Town and City Centres,79.7602367661934
+2024-08-04,Scotland,District or Local Centre,103.750652420492
+2024-08-04,Scotland,Retail Parks,97.848576747109
+2024-08-04,Scotland,Town and City Centres,107.104710187073
+2024-08-04,South East (England),District or Local Centre,105.648787916748
+2024-08-04,South East (England),Retail Parks,103.399021114413
+2024-08-04,South East (England),Town and City Centres,103.996853772826
+2024-08-04,South West (England),District or Local Centre,101.816019134569
+2024-08-04,South West (England),Retail Parks,101.710239037748
+2024-08-04,South West (England),Town and City Centres,104.744061128612
+2024-08-04,Wales,District or Local Centre,107.467911210437
+2024-08-04,Wales,Retail Parks,102.851415528332
+2024-08-04,Wales,Town and City Centres,102.18765103364
+2024-08-04,West Midlands (England),District or Local Centre,96.634577337159
+2024-08-04,West Midlands (England),Retail Parks,103.220456663057
+2024-08-04,West Midlands (England),Town and City Centres,101.255899330576
+2024-08-04,Yorkshire and The Humber,District or Local Centre,97.2647151222522
+2024-08-04,Yorkshire and The Humber,Retail Parks,93.058932868219
+2024-08-04,Yorkshire and The Humber,Town and City Centres,96.5991655024507
+2024-08-11,East (England),District or Local Centre,111.107840435012
+2024-08-11,East (England),Retail Parks,104.616437313351
+2024-08-11,East (England),Town and City Centres,102.871285413813
+2024-08-11,East Midlands (England),District or Local Centre,112.013656631705
+2024-08-11,East Midlands (England),Retail Parks,103.67667314779
+2024-08-11,East Midlands (England),Town and City Centres,98.8544349468626
+2024-08-11,London,District or Local Centre,106.482643665788
+2024-08-11,London,Retail Parks,102.829450768815
+2024-08-11,London,Town and City Centres,103.998823701883
+2024-08-11,North East (England),District or Local Centre,105.462342391365
+2024-08-11,North East (England),Retail Parks,102.245987746509
+2024-08-11,North East (England),Town and City Centres,97.4116953634098
+2024-08-11,North West (England),District or Local Centre,106.415059006593
+2024-08-11,North West (England),Retail Parks,102.67687941262
+2024-08-11,North West (England),Town and City Centres,99.3434862699739
+2024-08-11,Northern Ireland,District or Local Centre,90.1701023275813
+2024-08-11,Northern Ireland,Retail Parks,107.503140373303
+2024-08-11,Northern Ireland,Town and City Centres,92.7539055183007
+2024-08-11,Scotland,District or Local Centre,115.034975570072
+2024-08-11,Scotland,Retail Parks,105.290720648236
+2024-08-11,Scotland,Town and City Centres,119.594797507113
+2024-08-11,South East (England),District or Local Centre,112.541680096725
+2024-08-11,South East (England),Retail Parks,109.502952678171
+2024-08-11,South East (England),Town and City Centres,105.110998505758
+2024-08-11,South West (England),District or Local Centre,110.165331646864
+2024-08-11,South West (England),Retail Parks,108.474525036652
+2024-08-11,South West (England),Town and City Centres,108.63918077046
+2024-08-11,Wales,District or Local Centre,117.161491414112
+2024-08-11,Wales,Retail Parks,110.059236464292
+2024-08-11,Wales,Town and City Centres,113.46482948967
+2024-08-11,West Midlands (England),District or Local Centre,100.658224768323
+2024-08-11,West Midlands (England),Retail Parks,108.710198472514
+2024-08-11,West Midlands (England),Town and City Centres,99.4032680025076
+2024-08-11,Yorkshire and The Humber,District or Local Centre,104.698692712417
+2024-08-11,Yorkshire and The Humber,Retail Parks,98.8525523389999
+2024-08-11,Yorkshire and The Humber,Town and City Centres,94.9369454399335
+2024-08-18,East (England),District or Local Centre,114.86629327439
+2024-08-18,East (England),Retail Parks,106.834574235837
+2024-08-18,East (England),Town and City Centres,105.697537553458
+2024-08-18,East Midlands (England),District or Local Centre,116.245710535567
+2024-08-18,East Midlands (England),Retail Parks,106.044212703267
+2024-08-18,East Midlands (England),Town and City Centres,102.970936815589
+2024-08-18,London,District or Local Centre,111.802881860642
+2024-08-18,London,Retail Parks,108.404127992358
+2024-08-18,London,Town and City Centres,108.746401355802
+2024-08-18,North East (England),District or Local Centre,106.795026123765
+2024-08-18,North East (England),Retail Parks,104.786656661834
+2024-08-18,North East (England),Town and City Centres,103.87957575578
+2024-08-18,North West (England),District or Local Centre,109.019153402662
+2024-08-18,North West (England),Retail Parks,105.961379281609
+2024-08-18,North West (England),Town and City Centres,104.144711476674
+2024-08-18,Northern Ireland,District or Local Centre,116.409781267756
+2024-08-18,Northern Ireland,Retail Parks,112.771220346299
+2024-08-18,Northern Ireland,Town and City Centres,108.320533473195
+2024-08-18,Scotland,District or Local Centre,117.669928202158
+2024-08-18,Scotland,Retail Parks,107.520697748599
+2024-08-18,Scotland,Town and City Centres,122.71953075485
+2024-08-18,South East (England),District or Local Centre,116.801671004165
+2024-08-18,South East (England),Retail Parks,110.702301893009
+2024-08-18,South East (England),Town and City Centres,107.519288468624
+2024-08-18,South West (England),District or Local Centre,114.712273664046
+2024-08-18,South West (England),Retail Parks,110.832338315977
+2024-08-18,South West (England),Town and City Centres,110.855716132301
+2024-08-18,Wales,District or Local Centre,121.635807874019
+2024-08-18,Wales,Retail Parks,110.237376525447
+2024-08-18,Wales,Town and City Centres,109.559865808669
+2024-08-18,West Midlands (England),District or Local Centre,104.853230396328
+2024-08-18,West Midlands (England),Retail Parks,112.169167509075
+2024-08-18,West Midlands (England),Town and City Centres,103.38048825539
+2024-08-18,Yorkshire and The Humber,District or Local Centre,108.492628641457
+2024-08-18,Yorkshire and The Humber,Retail Parks,102.388197057631
+2024-08-18,Yorkshire and The Humber,Town and City Centres,99.62768451071
+2024-08-25,East (England),District or Local Centre,111.402201283949
+2024-08-25,East (England),Retail Parks,108.58545864684
+2024-08-25,East (England),Town and City Centres,102.603947414992
+2024-08-25,East Midlands (England),District or Local Centre,119.683268014118
+2024-08-25,East Midlands (England),Retail Parks,114.648003162043
+2024-08-25,East Midlands (England),Town and City Centres,105.574648576766
+2024-08-25,London,District or Local Centre,107.436590311641
+2024-08-25,London,Retail Parks,105.554943852841
+2024-08-25,London,Town and City Centres,103.577156657609
+2024-08-25,North East (England),District or Local Centre,108.687674296841
+2024-08-25,North East (England),Retail Parks,109.562021461823
+2024-08-25,North East (England),Town and City Centres,103.520660667187
+2024-08-25,North West (England),District or Local Centre,112.079827040447
+2024-08-25,North West (England),Retail Parks,110.462241873487
+2024-08-25,North West (England),Town and City Centres,107.194608662126
+2024-08-25,Northern Ireland,District or Local Centre,115.984909369193
+2024-08-25,Northern Ireland,Retail Parks,129.178633287404
+2024-08-25,Northern Ireland,Town and City Centres,110.464915895553
+2024-08-25,Scotland,District or Local Centre,118.346890396273
+2024-08-25,Scotland,Retail Parks,104.932705537332
+2024-08-25,Scotland,Town and City Centres,117.705804485021
+2024-08-25,South East (England),District or Local Centre,114.111061535235
+2024-08-25,South East (England),Retail Parks,113.830989920051
+2024-08-25,South East (England),Town and City Centres,104.54830787648
+2024-08-25,South West (England),District or Local Centre,111.512914179399
+2024-08-25,South West (England),Retail Parks,114.380050371466
+2024-08-25,South West (England),Town and City Centres,109.28126438607
+2024-08-25,Wales,District or Local Centre,122.84032462653
+2024-08-25,Wales,Retail Parks,115.076521922973
+2024-08-25,Wales,Town and City Centres,111.008775529435
+2024-08-25,West Midlands (England),District or Local Centre,108.458292919178
+2024-08-25,West Midlands (England),Retail Parks,117.863965205254
+2024-08-25,West Midlands (England),Town and City Centres,107.078941331639
+2024-08-25,Yorkshire and The Humber,District or Local Centre,110.959889847082
+2024-08-25,Yorkshire and The Humber,Retail Parks,106.983262068752
+2024-08-25,Yorkshire and The Humber,Town and City Centres,102.961858883007
+2024-09-01,East (England),District or Local Centre,107.95684134753
+2024-09-01,East (England),Retail Parks,106.936074781402
+2024-09-01,East (England),Town and City Centres,107.713115451609
+2024-09-01,East Midlands (England),District or Local Centre,111.05264246246
+2024-09-01,East Midlands (England),Retail Parks,108.69255655678
+2024-09-01,East Midlands (England),Town and City Centres,103.233205669873
+2024-09-01,London,District or Local Centre,103.847872532785
+2024-09-01,London,Retail Parks,103.718167427641
+2024-09-01,London,Town and City Centres,102.189151096848
+2024-09-01,North East (England),District or Local Centre,97.1451304448237
+2024-09-01,North East (England),Retail Parks,104.101859878922
+2024-09-01,North East (England),Town and City Centres,102.608555350304
+2024-09-01,North West (England),District or Local Centre,102.340354727321
+2024-09-01,North West (England),Retail Parks,101.893214891549
+2024-09-01,North West (England),Town and City Centres,103.193409159063
+2024-09-01,Northern Ireland,District or Local Centre,108.193884916024
+2024-09-01,Northern Ireland,Retail Parks,119.544466025865
+2024-09-01,Northern Ireland,Town and City Centres,107.491851796351
+2024-09-01,Scotland,District or Local Centre,107.760912309826
+2024-09-01,Scotland,Retail Parks,96.3822382609606
+2024-09-01,Scotland,Town and City Centres,98.3625336301351
+2024-09-01,South East (England),District or Local Centre,111.612155879691
+2024-09-01,South East (England),Retail Parks,108.633057810212
+2024-09-01,South East (England),Town and City Centres,108.099266060398
+2024-09-01,South West (England),District or Local Centre,107.957814967542
+2024-09-01,South West (England),Retail Parks,110.321203968711
+2024-09-01,South West (England),Town and City Centres,110.85973669345
+2024-09-01,Wales,District or Local Centre,113.157863039033
+2024-09-01,Wales,Retail Parks,109.391700630733
+2024-09-01,Wales,Town and City Centres,106.728919123481
+2024-09-01,West Midlands (England),District or Local Centre,101.429009634647
+2024-09-01,West Midlands (England),Retail Parks,114.416687951708
+2024-09-01,West Midlands (England),Town and City Centres,104.650049305614
+2024-09-01,Yorkshire and The Humber,District or Local Centre,102.331551225918
+2024-09-01,Yorkshire and The Humber,Retail Parks,101.445176591267
+2024-09-01,Yorkshire and The Humber,Town and City Centres,99.7846005765789
+2024-09-08,East (England),District or Local Centre,118.874506834078
+2024-09-08,East (England),Retail Parks,113.93786241601
+2024-09-08,East (England),Town and City Centres,107.872012121331
+2024-09-08,East Midlands (England),District or Local Centre,120.165407625642
+2024-09-08,East Midlands (England),Retail Parks,113.728402356627
+2024-09-08,East Midlands (England),Town and City Centres,105.831565005452
+2024-09-08,London,District or Local Centre,112.293930228617
+2024-09-08,London,Retail Parks,110.107203681275
+2024-09-08,London,Town and City Centres,104.71063262947
+2024-09-08,North East (England),District or Local Centre,110.248140174601
+2024-09-08,North East (England),Retail Parks,109.847960544049
+2024-09-08,North East (England),Town and City Centres,104.718416295404
+2024-09-08,North West (England),District or Local Centre,111.701677108222
+2024-09-08,North West (England),Retail Parks,107.555952284606
+2024-09-08,North West (England),Town and City Centres,99.3622285053335
+2024-09-08,Northern Ireland,District or Local Centre,120.463980588985
+2024-09-08,Northern Ireland,Retail Parks,121.044098034984
+2024-09-08,Northern Ireland,Town and City Centres,111.008878732252
+2024-09-08,Scotland,District or Local Centre,112.286790927054
+2024-09-08,Scotland,Retail Parks,101.904811780221
+2024-09-08,Scotland,Town and City Centres,99.304597581682
+2024-09-08,South East (England),District or Local Centre,118.893522747586
+2024-09-08,South East (England),Retail Parks,118.31359992057
+2024-09-08,South East (England),Town and City Centres,106.514483773485
+2024-09-08,South West (England),District or Local Centre,113.665277412642
+2024-09-08,South West (England),Retail Parks,119.476279656441
+2024-09-08,South West (England),Town and City Centres,103.917031700114
+2024-09-08,Wales,District or Local Centre,115.824477818824
+2024-09-08,Wales,Retail Parks,113.434109710787
+2024-09-08,Wales,Town and City Centres,102.539239616231
+2024-09-08,West Midlands (England),District or Local Centre,110.354024726595
+2024-09-08,West Midlands (England),Retail Parks,118.852370553975
+2024-09-08,West Midlands (England),Town and City Centres,105.774481184492
+2024-09-08,Yorkshire and The Humber,District or Local Centre,110.221904920937
+2024-09-08,Yorkshire and The Humber,Retail Parks,106.004776030366
+2024-09-08,Yorkshire and The Humber,Town and City Centres,96.1689117734552
+2024-09-15,East (England),District or Local Centre,120.018946134641
+2024-09-15,East (England),Retail Parks,114.564365783466
+2024-09-15,East (England),Town and City Centres,105.256241589208
+2024-09-15,East Midlands (England),District or Local Centre,122.958116978171
+2024-09-15,East Midlands (England),Retail Parks,116.135866693816
+2024-09-15,East Midlands (England),Town and City Centres,106.013547475772
+2024-09-15,London,District or Local Centre,125.471071144425
+2024-09-15,London,Retail Parks,119.041558764691
+2024-09-15,London,Town and City Centres,113.791658464551
+2024-09-15,North East (England),District or Local Centre,119.96605413306
+2024-09-15,North East (England),Retail Parks,115.231628869284
+2024-09-15,North East (England),Town and City Centres,107.694283371694
+2024-09-15,North West (England),District or Local Centre,121.202965641447
+2024-09-15,North West (England),Retail Parks,117.068902380882
+2024-09-15,North West (England),Town and City Centres,103.633316197575
+2024-09-15,Northern Ireland,District or Local Centre,134.674153967433
+2024-09-15,Northern Ireland,Retail Parks,131.574724283525
+2024-09-15,Northern Ireland,Town and City Centres,117.160304199603
+2024-09-15,Scotland,District or Local Centre,121.491144090407
+2024-09-15,Scotland,Retail Parks,107.153160959214
+2024-09-15,Scotland,Town and City Centres,105.011382167039
+2024-09-15,South East (England),District or Local Centre,122.210195771537
+2024-09-15,South East (England),Retail Parks,118.178207723222
+2024-09-15,South East (England),Town and City Centres,106.632683379558
+2024-09-15,South West (England),District or Local Centre,123.321266984963
+2024-09-15,South West (England),Retail Parks,114.577908828472
+2024-09-15,South West (England),Town and City Centres,104.076647977758
+2024-09-15,Wales,District or Local Centre,123.033047306932
+2024-09-15,Wales,Retail Parks,116.961674438272
+2024-09-15,Wales,Town and City Centres,103.467352416386
+2024-09-15,West Midlands (England),District or Local Centre,113.398902915117
+2024-09-15,West Midlands (England),Retail Parks,116.725365413188
+2024-09-15,West Midlands (England),Town and City Centres,100.491523988235
+2024-09-15,Yorkshire and The Humber,District or Local Centre,119.117347386415
+2024-09-15,Yorkshire and The Humber,Retail Parks,109.897804590154
+2024-09-15,Yorkshire and The Humber,Town and City Centres,98.6982585821018
+2024-09-22,East (England),District or Local Centre,111.959702891783
+2024-09-22,East (England),Retail Parks,105.031189542644
+2024-09-22,East (England),Town and City Centres,101.460042005954
+2024-09-22,East Midlands (England),District or Local Centre,116.547728012311
+2024-09-22,East Midlands (England),Retail Parks,107.084918679874
+2024-09-22,East Midlands (England),Town and City Centres,105.741060354438
+2024-09-22,London,District or Local Centre,115.128135409535
+2024-09-22,London,Retail Parks,108.348359770807
+2024-09-22,London,Town and City Centres,110.792360441863
+2024-09-22,North East (England),District or Local Centre,105.596797129945
+2024-09-22,North East (England),Retail Parks,100.357332789381
+2024-09-22,North East (England),Town and City Centres,103.621914235758
+2024-09-22,North West (England),District or Local Centre,111.954340145261
+2024-09-22,North West (England),Retail Parks,104.09196279116
+2024-09-22,North West (England),Town and City Centres,103.836267831898
+2024-09-22,Northern Ireland,District or Local Centre,128.01441493092
+2024-09-22,Northern Ireland,Retail Parks,110.873162120734
+2024-09-22,Northern Ireland,Town and City Centres,107.493350316562
+2024-09-22,Scotland,District or Local Centre,113.346214892002
+2024-09-22,Scotland,Retail Parks,97.1763462463163
+2024-09-22,Scotland,Town and City Centres,102.847731063298
+2024-09-22,South East (England),District or Local Centre,115.848218998383
+2024-09-22,South East (England),Retail Parks,107.415656302394
+2024-09-22,South East (England),Town and City Centres,104.163889047953
+2024-09-22,South West (England),District or Local Centre,115.391120662871
+2024-09-22,South West (England),Retail Parks,106.166176371578
+2024-09-22,South West (England),Town and City Centres,103.698715229685
+2024-09-22,Wales,District or Local Centre,114.937768178706
+2024-09-22,Wales,Retail Parks,106.273270768978
+2024-09-22,Wales,Town and City Centres,103.113737386633
+2024-09-22,West Midlands (England),District or Local Centre,108.450117432688
+2024-09-22,West Midlands (England),Retail Parks,110.20674669842
+2024-09-22,West Midlands (England),Town and City Centres,104.241474512381
+2024-09-22,Yorkshire and The Humber,District or Local Centre,109.592176652223
+2024-09-22,Yorkshire and The Humber,Retail Parks,98.9762271542607
+2024-09-22,Yorkshire and The Humber,Town and City Centres,98.4611323187911
+2024-09-29,East (England),District or Local Centre,111.078850351404
+2024-09-29,East (England),Retail Parks,107.049825392811
+2024-09-29,East (England),Town and City Centres,97.3257163340505
+2024-09-29,East Midlands (England),District or Local Centre,115.966548435441
+2024-09-29,East Midlands (England),Retail Parks,107.191384764437
+2024-09-29,East Midlands (England),Town and City Centres,101.042117263859
+2024-09-29,London,District or Local Centre,113.990279136165
+2024-09-29,London,Retail Parks,109.944188879817
+2024-09-29,London,Town and City Centres,107.094908512453
+2024-09-29,North East (England),District or Local Centre,103.78403088979
+2024-09-29,North East (England),Retail Parks,99.2336104089111
+2024-09-29,North East (England),Town and City Centres,96.6749315921012
+2024-09-29,North West (England),District or Local Centre,109.005156787429
+2024-09-29,North West (England),Retail Parks,104.926910062076
+2024-09-29,North West (England),Town and City Centres,92.0854217538448
+2024-09-29,Northern Ireland,District or Local Centre,126.980389346465
+2024-09-29,Northern Ireland,Retail Parks,112.721417069243
+2024-09-29,Northern Ireland,Town and City Centres,100.271981418349
+2024-09-29,Scotland,District or Local Centre,108.884970856121
+2024-09-29,Scotland,Retail Parks,98.1542226263646
+2024-09-29,Scotland,Town and City Centres,94.0759215088238
+2024-09-29,South East (England),District or Local Centre,114.466600325699
+2024-09-29,South East (England),Retail Parks,110.609783891488
+2024-09-29,South East (England),Town and City Centres,97.6626946268879
+2024-09-29,South West (England),District or Local Centre,113.541641771014
+2024-09-29,South West (England),Retail Parks,110.182428245394
+2024-09-29,South West (England),Town and City Centres,96.2546462609786
+2024-09-29,Wales,District or Local Centre,113.81756759887
+2024-09-29,Wales,Retail Parks,106.424004666878
+2024-09-29,Wales,Town and City Centres,95.7779986605184
+2024-09-29,West Midlands (England),District or Local Centre,107.921326966482
+2024-09-29,West Midlands (England),Retail Parks,109.40810798171
+2024-09-29,West Midlands (England),Town and City Centres,96.9552240330503
+2024-09-29,Yorkshire and The Humber,District or Local Centre,108.075522108415
+2024-09-29,Yorkshire and The Humber,Retail Parks,99.6118793297553
+2024-09-29,Yorkshire and The Humber,Town and City Centres,89.9203037708138
+2024-10-06,East (England),District or Local Centre,119.063165378169
+2024-10-06,East (England),Retail Parks,114.885492509522
+2024-10-06,East (England),Town and City Centres,109.575821198322
+2024-10-06,East Midlands (England),District or Local Centre,102.46936019094
+2024-10-06,East Midlands (England),Retail Parks,96.5115056566761
+2024-10-06,East Midlands (England),Town and City Centres,93.6158700392138
+2024-10-06,London,District or Local Centre,121.885058866219
+2024-10-06,London,Retail Parks,115.882789497843
+2024-10-06,London,Town and City Centres,119.260767420912
+2024-10-06,North East (England),District or Local Centre,93.2198429885017
+2024-10-06,North East (England),Retail Parks,90.3585712516482
+2024-10-06,North East (England),Town and City Centres,94.9585601248629
+2024-10-06,North West (England),District or Local Centre,97.9620686900785
+2024-10-06,North West (England),Retail Parks,93.2937387768904
+2024-10-06,North West (England),Town and City Centres,89.9115901983464
+2024-10-06,Northern Ireland,District or Local Centre,115.309209482322
+2024-10-06,Northern Ireland,Retail Parks,98.7045614268085
+2024-10-06,Northern Ireland,Town and City Centres,95.6730228898962
+2024-10-06,Scotland,District or Local Centre,97.4869297213132
+2024-10-06,Scotland,Retail Parks,88.6991958942522
+2024-10-06,Scotland,Town and City Centres,91.9852471900621
+2024-10-06,South East (England),District or Local Centre,124.094579511338
+2024-10-06,South East (England),Retail Parks,121.496444826551
+2024-10-06,South East (England),Town and City Centres,111.723477747898
+2024-10-06,South West (England),District or Local Centre,121.966330659617
+2024-10-06,South West (England),Retail Parks,114.907672923482
+2024-10-06,South West (England),Town and City Centres,106.660662628683
+2024-10-06,Wales,District or Local Centre,114.434650796695
+2024-10-06,Wales,Retail Parks,108.363969508686
+2024-10-06,Wales,Town and City Centres,100.924161228189
+2024-10-06,West Midlands (England),District or Local Centre,97.2389092985367
+2024-10-06,West Midlands (England),Retail Parks,95.8267529580211
+2024-10-06,West Midlands (England),Town and City Centres,93.0937666382509
+2024-10-06,Yorkshire and The Humber,District or Local Centre,95.5181036263858
+2024-10-06,Yorkshire and The Humber,Retail Parks,88.5602614631094
+2024-10-06,Yorkshire and The Humber,Town and City Centres,84.9472715294294
+2024-10-13,East (England),District or Local Centre,120.983646916838
+2024-10-13,East (England),Retail Parks,115.330869903426
+2024-10-13,East (England),Town and City Centres,105.096215322308
+2024-10-13,East Midlands (England),District or Local Centre,111.735038707213
+2024-10-13,East Midlands (England),Retail Parks,103.389214719469
+2024-10-13,East Midlands (England),Town and City Centres,95.9383361644421
+2024-10-13,London,District or Local Centre,125.973070348363
+2024-10-13,London,Retail Parks,116.950965433712
+2024-10-13,London,Town and City Centres,119.700131372225
+2024-10-13,North East (England),District or Local Centre,101.282381841967
+2024-10-13,North East (England),Retail Parks,94.5493090109058
+2024-10-13,North East (England),Town and City Centres,93.4430493952775
+2024-10-13,North West (England),District or Local Centre,105.398615155583
+2024-10-13,North West (England),Retail Parks,101.661641224279
+2024-10-13,North West (England),Town and City Centres,91.3659876622542
+2024-10-13,Northern Ireland,District or Local Centre,130.415197104728
+2024-10-13,Northern Ireland,Retail Parks,113.866892441523
+2024-10-13,Northern Ireland,Town and City Centres,99.9108380474282
+2024-10-13,Scotland,District or Local Centre,102.909916888676
+2024-10-13,Scotland,Retail Parks,95.4434007626865
+2024-10-13,Scotland,Town and City Centres,90.9763984231707
+2024-10-13,South East (England),District or Local Centre,124.028989219827
+2024-10-13,South East (England),Retail Parks,121.503214436419
+2024-10-13,South East (England),Town and City Centres,107.198831401335
+2024-10-13,South West (England),District or Local Centre,123.338272630838
+2024-10-13,South West (England),Retail Parks,116.390237333967
+2024-10-13,South West (England),Town and City Centres,103.149506576633
+2024-10-13,Wales,District or Local Centre,118.063952427148
+2024-10-13,Wales,Retail Parks,111.474569038083
+2024-10-13,Wales,Town and City Centres,99.5613755118046
+2024-10-13,West Midlands (England),District or Local Centre,105.340816410621
+2024-10-13,West Midlands (England),Retail Parks,103.886888294906
+2024-10-13,West Midlands (England),Town and City Centres,93.9811400173048
+2024-10-13,Yorkshire and The Humber,District or Local Centre,104.057997265989
+2024-10-13,Yorkshire and The Humber,Retail Parks,95.3714700388666
+2024-10-13,Yorkshire and The Humber,Town and City Centres,87.4960868326005
+2024-10-20,East (England),District or Local Centre,109.685542333104
+2024-10-20,East (England),Retail Parks,110.625094609884
+2024-10-20,East (England),Town and City Centres,101.183290697315
+2024-10-20,East Midlands (England),District or Local Centre,117.119112427774
+2024-10-20,East Midlands (England),Retail Parks,108.606052863073
+2024-10-20,East Midlands (England),Town and City Centres,107.31078080698
+2024-10-20,London,District or Local Centre,112.287810643813
+2024-10-20,London,Retail Parks,105.355465214214
+2024-10-20,London,Town and City Centres,109.494150298302
+2024-10-20,North East (England),District or Local Centre,108.246346390207
+2024-10-20,North East (England),Retail Parks,101.717820015007
+2024-10-20,North East (England),Town and City Centres,109.334097262696
+2024-10-20,North West (England),District or Local Centre,110.346901282114
+2024-10-20,North West (England),Retail Parks,105.966187039407
+2024-10-20,North West (England),Town and City Centres,101.318382384441
+2024-10-20,Northern Ireland,District or Local Centre,136.046029495324
+2024-10-20,Northern Ireland,Retail Parks,119.8543530831
+2024-10-20,Northern Ireland,Town and City Centres,108.37298168059
+2024-10-20,Scotland,District or Local Centre,107.839154171458
+2024-10-20,Scotland,Retail Parks,105.066961203921
+2024-10-20,Scotland,Town and City Centres,101.184744932868
+2024-10-20,South East (England),District or Local Centre,112.333930589707
+2024-10-20,South East (England),Retail Parks,111.393930367793
+2024-10-20,South East (England),Town and City Centres,101.908588703186
+2024-10-20,South West (England),District or Local Centre,112.436734401227
+2024-10-20,South West (England),Retail Parks,109.436336980433
+2024-10-20,South West (England),Town and City Centres,100.199218804969
+2024-10-20,Wales,District or Local Centre,112.764078716096
+2024-10-20,Wales,Retail Parks,109.530689030096
+2024-10-20,Wales,Town and City Centres,99.7711127930623
+2024-10-20,West Midlands (England),District or Local Centre,112.472129766554
+2024-10-20,West Midlands (England),Retail Parks,112.311267641102
+2024-10-20,West Midlands (England),Town and City Centres,102.763795676853
+2024-10-20,Yorkshire and The Humber,District or Local Centre,110.104096205498
+2024-10-20,Yorkshire and The Humber,Retail Parks,105.341842645623
+2024-10-20,Yorkshire and The Humber,Town and City Centres,99.2067756590864
+2024-10-27,East (England),District or Local Centre,110.711791292806
+2024-10-27,East (England),Retail Parks,111.228847855057
+2024-10-27,East (England),Town and City Centres,106.487502513354
+2024-10-27,East Midlands (England),District or Local Centre,116.048718956141
+2024-10-27,East Midlands (England),Retail Parks,109.303405716963
+2024-10-27,East Midlands (England),Town and City Centres,110.306192805075
+2024-10-27,London,District or Local Centre,112.184808369067
+2024-10-27,London,Retail Parks,108.89531732833
+2024-10-27,London,Town and City Centres,112.467230680931
+2024-10-27,North East (England),District or Local Centre,106.808471597623
+2024-10-27,North East (England),Retail Parks,103.978013652225
+2024-10-27,North East (England),Town and City Centres,109.496267612359
+2024-10-27,North West (England),District or Local Centre,108.599254945692
+2024-10-27,North West (England),Retail Parks,108.041535822203
+2024-10-27,North West (England),Town and City Centres,107.470119521912
+2024-10-27,Northern Ireland,District or Local Centre,132.867168663906
+2024-10-27,Northern Ireland,Retail Parks,116.40685957136
+2024-10-27,Northern Ireland,Town and City Centres,107.587757089874
+2024-10-27,Scotland,District or Local Centre,109.769444074564
+2024-10-27,Scotland,Retail Parks,105.143134631773
+2024-10-27,Scotland,Town and City Centres,104.136103030836
+2024-10-27,South East (England),District or Local Centre,111.760508169932
+2024-10-27,South East (England),Retail Parks,111.108478485052
+2024-10-27,South East (England),Town and City Centres,105.184684183402
+2024-10-27,South West (England),District or Local Centre,112.967126707689
+2024-10-27,South West (England),Retail Parks,108.922454599041
+2024-10-27,South West (England),Town and City Centres,105.803881047678
+2024-10-27,Wales,District or Local Centre,115.975505688562
+2024-10-27,Wales,Retail Parks,110.595614230846
+2024-10-27,Wales,Town and City Centres,106.178738719022
+2024-10-27,West Midlands (England),District or Local Centre,111.96819277928
+2024-10-27,West Midlands (England),Retail Parks,113.752055055707
+2024-10-27,West Midlands (England),Town and City Centres,107.510498456992
+2024-10-27,Yorkshire and The Humber,District or Local Centre,109.998316007551
+2024-10-27,Yorkshire and The Humber,Retail Parks,106.533122116149
+2024-10-27,Yorkshire and The Humber,Town and City Centres,106.095118391809
+2024-11-03,East (England),District or Local Centre,118.92802698843
+2024-11-03,East (England),Retail Parks,121.936280407507
+2024-11-03,East (England),Town and City Centres,111.155751118113
+2024-11-03,East Midlands (England),District or Local Centre,130.472094129324
+2024-11-03,East Midlands (England),Retail Parks,117.316309406412
+2024-11-03,East Midlands (England),Town and City Centres,114.055323644145
+2024-11-03,London,District or Local Centre,119.267422570665
+2024-11-03,London,Retail Parks,113.506920264313
+2024-11-03,London,Town and City Centres,119.164526833864
+2024-11-03,North East (England),District or Local Centre,115.872302798399
+2024-11-03,North East (England),Retail Parks,113.576096221233
+2024-11-03,North East (England),Town and City Centres,119.66607725565
+2024-11-03,North West (England),District or Local Centre,118.396402966414
+2024-11-03,North West (England),Retail Parks,113.726709418317
+2024-11-03,North West (England),Town and City Centres,110.109561752988
+2024-11-03,Northern Ireland,District or Local Centre,137.561235302248
+2024-11-03,Northern Ireland,Retail Parks,132.587390916989
+2024-11-03,Northern Ireland,Town and City Centres,121.300715543401
+2024-11-03,Scotland,District or Local Centre,122.603053279306
+2024-11-03,Scotland,Retail Parks,110.165820030755
+2024-11-03,Scotland,Town and City Centres,110.277210057705
+2024-11-03,South East (England),District or Local Centre,121.258714289535
+2024-11-03,South East (England),Retail Parks,121.71532887893
+2024-11-03,South East (England),Town and City Centres,110.568276479035
+2024-11-03,South West (England),District or Local Centre,121.869352516928
+2024-11-03,South West (England),Retail Parks,121.742033792576
+2024-11-03,South West (England),Town and City Centres,111.535190966603
+2024-11-03,Wales,District or Local Centre,122.155603180295
+2024-11-03,Wales,Retail Parks,122.067051135985
+2024-11-03,Wales,Town and City Centres,113.033196244183
+2024-11-03,West Midlands (England),District or Local Centre,117.2855291927
+2024-11-03,West Midlands (England),Retail Parks,124.541772042608
+2024-11-03,West Midlands (England),Town and City Centres,112.215066961578
+2024-11-03,Yorkshire and The Humber,District or Local Centre,115.992055517976
+2024-11-03,Yorkshire and The Humber,Retail Parks,113.675342697457
+2024-11-03,Yorkshire and The Humber,Town and City Centres,105.59867178143
+2024-11-10,East (England),District or Local Centre,107.831068984803
+2024-11-10,East (England),Retail Parks,110.436968598706
+2024-11-10,East (England),Town and City Centres,103.529464036262
+2024-11-10,East Midlands (England),District or Local Centre,113.842086761186
+2024-11-10,East Midlands (England),Retail Parks,109.002639028071
+2024-11-10,East Midlands (England),Town and City Centres,106.000896287996
+2024-11-10,London,District or Local Centre,108.547842495286
+2024-11-10,London,Retail Parks,103.056813518217
+2024-11-10,London,Town and City Centres,106.77396090207
+2024-11-10,North East (England),District or Local Centre,104.656404870109
+2024-11-10,North East (England),Retail Parks,101.868985262299
+2024-11-10,North East (England),Town and City Centres,104.711007497703
+2024-11-10,North West (England),District or Local Centre,107.300465580513
+2024-11-10,North West (England),Retail Parks,103.799490858449
+2024-11-10,North West (England),Town and City Centres,101.525350212055
+2024-11-10,Northern Ireland,District or Local Centre,125.050549518052
+2024-11-10,Northern Ireland,Retail Parks,117.02663368583
+2024-11-10,Northern Ireland,Town and City Centres,101.335930768366
+2024-11-10,Scotland,District or Local Centre,109.526942900936
+2024-11-10,Scotland,Retail Parks,103.019800330402
+2024-11-10,Scotland,Town and City Centres,99.5120285644405
+2024-11-10,South East (England),District or Local Centre,109.468789014611
+2024-11-10,South East (England),Retail Parks,109.825637415182
+2024-11-10,South East (England),Town and City Centres,103.659974091165
+2024-11-10,South West (England),District or Local Centre,110.579901716559
+2024-11-10,South West (England),Retail Parks,107.937284365197
+2024-11-10,South West (England),Town and City Centres,101.793773356947
+2024-11-10,Wales,District or Local Centre,106.689608078045
+2024-11-10,Wales,Retail Parks,107.968537724584
+2024-11-10,Wales,Town and City Centres,101.513857352305
+2024-11-10,West Midlands (England),District or Local Centre,106.827773893513
+2024-11-10,West Midlands (England),Retail Parks,111.552201113058
+2024-11-10,West Midlands (England),Town and City Centres,105.086713615883
+2024-11-10,Yorkshire and The Humber,District or Local Centre,105.221225663479
+2024-11-10,Yorkshire and The Humber,Retail Parks,102.818330790118
+2024-11-10,Yorkshire and The Humber,Town and City Centres,97.5301489106209
+2024-11-17,East (England),District or Local Centre,108.295802325094
+2024-11-17,East (England),Retail Parks,113.349859255493
+2024-11-17,East (England),Town and City Centres,105.575164525829
+2024-11-17,East Midlands (England),District or Local Centre,111.825916038053
+2024-11-17,East Midlands (England),Retail Parks,111.231772673616
+2024-11-17,East Midlands (England),Town and City Centres,109.647357872421
+2024-11-17,London,District or Local Centre,110.975513995201
+2024-11-17,London,Retail Parks,106.793284362162
+2024-11-17,London,Town and City Centres,111.861384715247
+2024-11-17,North East (England),District or Local Centre,104.944296192716
+2024-11-17,North East (England),Retail Parks,105.742822382656
+2024-11-17,North East (England),Town and City Centres,107.984872881495
+2024-11-17,North West (England),District or Local Centre,108.348522476272
+2024-11-17,North West (England),Retail Parks,105.76025474706
+2024-11-17,North West (England),Town and City Centres,105.088784646361
+2024-11-17,Northern Ireland,District or Local Centre,126.437781861553
+2024-11-17,Northern Ireland,Retail Parks,117.303318558361
+2024-11-17,Northern Ireland,Town and City Centres,107.885962611921
+2024-11-17,Scotland,District or Local Centre,108.780486382514
+2024-11-17,Scotland,Retail Parks,105.57161016344
+2024-11-17,Scotland,Town and City Centres,102.761928055505
+2024-11-17,South East (England),District or Local Centre,109.730305670464
+2024-11-17,South East (England),Retail Parks,109.157702574934
+2024-11-17,South East (England),Town and City Centres,105.593736933487
+2024-11-17,South West (England),District or Local Centre,110.472352496705
+2024-11-17,South West (England),Retail Parks,110.45036157259
+2024-11-17,South West (England),Town and City Centres,103.381090898857
+2024-11-17,Wales,District or Local Centre,108.443569779972
+2024-11-17,Wales,Retail Parks,110.284358519597
+2024-11-17,Wales,Town and City Centres,104.89295799479
+2024-11-17,West Midlands (England),District or Local Centre,106.934382237349
+2024-11-17,West Midlands (England),Retail Parks,113.858180470765
+2024-11-17,West Midlands (England),Town and City Centres,109.372492957405
+2024-11-17,Yorkshire and The Humber,District or Local Centre,107.61631576415
+2024-11-17,Yorkshire and The Humber,Retail Parks,106.972349585053
+2024-11-17,Yorkshire and The Humber,Town and City Centres,104.002255230406
+2024-11-24,East (England),District or Local Centre,110.15919569912
+2024-11-24,East (England),Retail Parks,117.71525771951
+2024-11-24,East (England),Town and City Centres,105.934752960862
+2024-11-24,East Midlands (England),District or Local Centre,114.173489722155
+2024-11-24,East Midlands (England),Retail Parks,116.935693154098
+2024-11-24,East Midlands (England),Town and City Centres,105.435485511227
+2024-11-24,London,District or Local Centre,114.908861023521
+2024-11-24,London,Retail Parks,112.073390979562
+2024-11-24,London,Town and City Centres,115.227620458586
+2024-11-24,North East (England),District or Local Centre,106.367934601215
+2024-11-24,North East (England),Retail Parks,109.044781338559
+2024-11-24,North East (England),Town and City Centres,107.292561896389
+2024-11-24,North West (England),District or Local Centre,111.186698196053
+2024-11-24,North West (England),Retail Parks,112.264349754764
+2024-11-24,North West (England),Town and City Centres,104.181928201174
+2024-11-24,Northern Ireland,District or Local Centre,129.478431352475
+2024-11-24,Northern Ireland,Retail Parks,121.221176353404
+2024-11-24,Northern Ireland,Town and City Centres,111.014872813097
+2024-11-24,Scotland,District or Local Centre,110.778326712744
+2024-11-24,Scotland,Retail Parks,106.941779696925
+2024-11-24,Scotland,Town and City Centres,101.727426842984
+2024-11-24,South East (England),District or Local Centre,112.145886320483
+2024-11-24,South East (England),Retail Parks,117.145842218446
+2024-11-24,South East (England),Town and City Centres,105.263772036826
+2024-11-24,South West (England),District or Local Centre,109.43868499477
+2024-11-24,South West (England),Retail Parks,112.852143397917
+2024-11-24,South West (England),Town and City Centres,97.8769426848905
+2024-11-24,Wales,District or Local Centre,109.274686339205
+2024-11-24,Wales,Retail Parks,117.672277099802
+2024-11-24,Wales,Town and City Centres,101.538174718248
+2024-11-24,West Midlands (England),District or Local Centre,107.310781635372
+2024-11-24,West Midlands (England),Retail Parks,120.050328629039
+2024-11-24,West Midlands (England),Town and City Centres,106.861034775248
+2024-11-24,Yorkshire and The Humber,District or Local Centre,107.2961449309
+2024-11-24,Yorkshire and The Humber,Retail Parks,108.116341626215
+2024-11-24,Yorkshire and The Humber,Town and City Centres,99.4197609891864
+2024-12-01,East (England),District or Local Centre,117.107895739171
+2024-12-01,East (England),Retail Parks,128.474315549446
+2024-12-01,East (England),Town and City Centres,115.224560153685
+2024-12-01,East Midlands (England),District or Local Centre,121.950303704421
+2024-12-01,East Midlands (England),Retail Parks,124.844792411098
+2024-12-01,East Midlands (England),Town and City Centres,121.228547113267
+2024-12-01,London,District or Local Centre,120.443993270003
+2024-12-01,London,Retail Parks,118.82420569608
+2024-12-01,London,Town and City Centres,125.06655457169
+2024-12-01,North East (England),District or Local Centre,110.305876621168
+2024-12-01,North East (England),Retail Parks,118.174798021374
+2024-12-01,North East (England),Town and City Centres,125.442469862657
+2024-12-01,North West (England),District or Local Centre,118.354654441669
+2024-12-01,North West (England),Retail Parks,118.414273271351
+2024-12-01,North West (England),Town and City Centres,119.491924774022
+2024-12-01,Northern Ireland,District or Local Centre,138.508238931575
+2024-12-01,Northern Ireland,Retail Parks,131.547055796271
+2024-12-01,Northern Ireland,Town and City Centres,125.081482036489
+2024-12-01,Scotland,District or Local Centre,117.013862902763
+2024-12-01,Scotland,Retail Parks,119.479925921341
+2024-12-01,Scotland,Town and City Centres,116.879618822349
+2024-12-01,South East (England),District or Local Centre,118.321226341399
+2024-12-01,South East (England),Retail Parks,124.699598562135
+2024-12-01,South East (England),Town and City Centres,115.963537474353
+2024-12-01,South West (England),District or Local Centre,117.635865918296
+2024-12-01,South West (England),Retail Parks,121.696691229512
+2024-12-01,South West (England),Town and City Centres,117.723236632137
+2024-12-01,Wales,District or Local Centre,114.729294125386
+2024-12-01,Wales,Retail Parks,126.211254536699
+2024-12-01,Wales,Town and City Centres,113.243946749021
+2024-12-01,West Midlands (England),District or Local Centre,114.141564107914
+2024-12-01,West Midlands (England),Retail Parks,129.388465786245
+2024-12-01,West Midlands (England),Town and City Centres,125.779324498187
+2024-12-01,Yorkshire and The Humber,District or Local Centre,116.599849431263
+2024-12-01,Yorkshire and The Humber,Retail Parks,117.849367712507
+2024-12-01,Yorkshire and The Humber,Town and City Centres,117.066393796247
+2024-12-08,East (England),District or Local Centre,109.016540403703
+2024-12-08,East (England),Retail Parks,121.268651819004
+2024-12-08,East (England),Town and City Centres,109.783667079095
+2024-12-08,East Midlands (England),District or Local Centre,112.97467080095
+2024-12-08,East Midlands (England),Retail Parks,117.58247461782
+2024-12-08,East Midlands (England),Town and City Centres,113.26267807155
+2024-12-08,London,District or Local Centre,114.773070657564
+2024-12-08,London,Retail Parks,112.918494029225
+2024-12-08,London,Town and City Centres,119.954879441459
+2024-12-08,North East (England),District or Local Centre,101.870028140586
+2024-12-08,North East (England),Retail Parks,106.130752475103
+2024-12-08,North East (England),Town and City Centres,115.956739207028
+2024-12-08,North West (England),District or Local Centre,109.4569096101
+2024-12-08,North West (England),Retail Parks,110.106467796436
+2024-12-08,North West (England),Town and City Centres,109.298022961916
+2024-12-08,Northern Ireland,District or Local Centre,129.898184312501
+2024-12-08,Northern Ireland,Retail Parks,116.810819485255
+2024-12-08,Northern Ireland,Town and City Centres,115.036901060203
+2024-12-08,Scotland,District or Local Centre,107.193294332276
+2024-12-08,Scotland,Retail Parks,107.761596214181
+2024-12-08,Scotland,Town and City Centres,103.552288751005
+2024-12-08,South East (England),District or Local Centre,111.312636265238
+2024-12-08,South East (England),Retail Parks,117.609560494362
+2024-12-08,South East (England),Town and City Centres,110.346787272042
+2024-12-08,South West (England),District or Local Centre,108.511187876537
+2024-12-08,South West (England),Retail Parks,113.161297236989
+2024-12-08,South West (England),Town and City Centres,102.967777212666
+2024-12-08,Wales,District or Local Centre,106.678489461868
+2024-12-08,Wales,Retail Parks,110.286316102687
+2024-12-08,Wales,Town and City Centres,92.2509673752139
+2024-12-08,West Midlands (England),District or Local Centre,106.61521124476
+2024-12-08,West Midlands (England),Retail Parks,119.442355912265
+2024-12-08,West Midlands (England),Town and City Centres,112.720252669462
+2024-12-08,Yorkshire and The Humber,District or Local Centre,108.845701007848
+2024-12-08,Yorkshire and The Humber,Retail Parks,111.892970359876
+2024-12-08,Yorkshire and The Humber,Town and City Centres,110.648020521351
+2024-12-15,East (England),District or Local Centre,114.715098838345
+2024-12-15,East (England),Retail Parks,120.63164839511
+2024-12-15,East (England),Town and City Centres,115.710663472668
+2024-12-15,East Midlands (England),District or Local Centre,112.887058523913
+2024-12-15,East Midlands (England),Retail Parks,112.538643861631
+2024-12-15,East Midlands (England),Town and City Centres,120.613991337829
+2024-12-15,London,District or Local Centre,113.914653951329
+2024-12-15,London,Retail Parks,110.435378215789
+2024-12-15,London,Town and City Centres,123.439203805228
+2024-12-15,North East (England),District or Local Centre,103.784821800017
+2024-12-15,North East (England),Retail Parks,108.217925648554
+2024-12-15,North East (England),Town and City Centres,124.358315799179
+2024-12-15,North West (England),District or Local Centre,111.631211390156
+2024-12-15,North West (England),Retail Parks,111.226675363366
+2024-12-15,North West (England),Town and City Centres,117.871524654072
+2024-12-15,Northern Ireland,District or Local Centre,135.052955419164
+2024-12-15,Northern Ireland,Retail Parks,120.56820005423
+2024-12-15,Northern Ireland,Town and City Centres,133.177986738096
+2024-12-15,Scotland,District or Local Centre,103.371592469731
+2024-12-15,Scotland,Retail Parks,105.426880650521
+2024-12-15,Scotland,Town and City Centres,100.022423775748
+2024-12-15,South East (England),District or Local Centre,111.722505211332
+2024-12-15,South East (England),Retail Parks,114.707654397877
+2024-12-15,South East (England),Town and City Centres,116.885148662475
+2024-12-15,South West (England),District or Local Centre,109.481888527532
+2024-12-15,South West (England),Retail Parks,113.492435349062
+2024-12-15,South West (England),Town and City Centres,109.651156011845
+2024-12-15,Wales,District or Local Centre,107.173267881746
+2024-12-15,Wales,Retail Parks,111.208337737895
+2024-12-15,Wales,Town and City Centres,97.8216706233047
+2024-12-15,West Midlands (England),District or Local Centre,110.091428100521
+2024-12-15,West Midlands (England),Retail Parks,122.117076118904
+2024-12-15,West Midlands (England),Town and City Centres,123.445340991841
+2024-12-15,Yorkshire and The Humber,District or Local Centre,109.578733015026
+2024-12-15,Yorkshire and The Humber,Retail Parks,109.306711723099
+2024-12-15,Yorkshire and The Humber,Town and City Centres,117.853699714825
+2024-12-22,East (England),District or Local Centre,119.982374029167
+2024-12-22,East (England),Retail Parks,132.701463270365
+2024-12-22,East (England),Town and City Centres,126.020873449722
+2024-12-22,East Midlands (England),District or Local Centre,116.759956509483
+2024-12-22,East Midlands (England),Retail Parks,124.961905104117
+2024-12-22,East Midlands (England),Town and City Centres,124.935345131701
+2024-12-22,London,District or Local Centre,110.131011292309
+2024-12-22,London,Retail Parks,110.692055030365
+2024-12-22,London,Town and City Centres,119.914351339536
+2024-12-22,North East (England),District or Local Centre,109.477793613558
+2024-12-22,North East (England),Retail Parks,126.805787261323
+2024-12-22,North East (England),Town and City Centres,129.320563858897
+2024-12-22,North West (England),District or Local Centre,112.680716211628
+2024-12-22,North West (England),Retail Parks,118.764438297637
+2024-12-22,North West (England),Town and City Centres,118.950809664568
+2024-12-22,Northern Ireland,District or Local Centre,135.641633350908
+2024-12-22,Northern Ireland,Retail Parks,132.449048480723
+2024-12-22,Northern Ireland,Town and City Centres,144.614692990672
+2024-12-22,Scotland,District or Local Centre,100.886319920767
+2024-12-22,Scotland,Retail Parks,114.807638290478
+2024-12-22,Scotland,Town and City Centres,91.7176656451391
+2024-12-22,South East (England),District or Local Centre,114.030833067078
+2024-12-22,South East (England),Retail Parks,122.065092055412
+2024-12-22,South East (England),Town and City Centres,125.068148447469
+2024-12-22,South West (England),District or Local Centre,106.880024708744
+2024-12-22,South West (England),Retail Parks,119.407578803314
+2024-12-22,South West (England),Town and City Centres,106.626889915025
+2024-12-22,Wales,District or Local Centre,107.28260094082
+2024-12-22,Wales,Retail Parks,114.986473100851
+2024-12-22,Wales,Town and City Centres,97.8196441761428
+2024-12-22,West Midlands (England),District or Local Centre,114.192579143615
+2024-12-22,West Midlands (England),Retail Parks,136.330686793322
+2024-12-22,West Midlands (England),Town and City Centres,127.847308790189
+2024-12-22,Yorkshire and The Humber,District or Local Centre,112.098707429661
+2024-12-22,Yorkshire and The Humber,Retail Parks,118.498660492626
+2024-12-22,Yorkshire and The Humber,Town and City Centres,118.818947673359
+2024-12-29,East (England),District or Local Centre,96.9727216693293
+2024-12-29,East (England),Retail Parks,104.619937332163
+2024-12-29,East (England),Town and City Centres,100.841022752346
+2024-12-29,East Midlands (England),District or Local Centre,94.5113357226272
+2024-12-29,East Midlands (England),Retail Parks,100.41481848198
+2024-12-29,East Midlands (England),Town and City Centres,95.2926390037092
+2024-12-29,London,District or Local Centre,81.1958750906423
+2024-12-29,London,Retail Parks,85.2638909345181
+2024-12-29,London,Town and City Centres,91.691280296941
+2024-12-29,North East (England),District or Local Centre,91.106530862108
+2024-12-29,North East (England),Retail Parks,99.164402223404
+2024-12-29,North East (England),Town and City Centres,104.149585271969
+2024-12-29,North West (England),District or Local Centre,92.1701245143718
+2024-12-29,North West (England),Retail Parks,93.5285176160252
+2024-12-29,North West (England),Town and City Centres,94.72513173114
+2024-12-29,Northern Ireland,District or Local Centre,96.8247224255578
+2024-12-29,Northern Ireland,Retail Parks,103.662754342569
+2024-12-29,Northern Ireland,Town and City Centres,102.125650919717
+2024-12-29,Scotland,District or Local Centre,79.8397451162013
+2024-12-29,Scotland,Retail Parks,94.7311792122715
+2024-12-29,Scotland,Town and City Centres,73.9573275989797
+2024-12-29,South East (England),District or Local Centre,90.9630371964514
+2024-12-29,South East (England),Retail Parks,94.3457961850992
+2024-12-29,South East (England),Town and City Centres,100.104045905529
+2024-12-29,South West (England),District or Local Centre,82.8749469148081
+2024-12-29,South West (England),Retail Parks,94.0720781870669
+2024-12-29,South West (England),Town and City Centres,87.5022866941539
+2024-12-29,Wales,District or Local Centre,91.7674986171221
+2024-12-29,Wales,Retail Parks,90.9982499207179
+2024-12-29,Wales,Town and City Centres,81.2544518511088
+2024-12-29,West Midlands (England),District or Local Centre,95.9465283941186
+2024-12-29,West Midlands (England),Retail Parks,112.59636727308
+2024-12-29,West Midlands (England),Town and City Centres,101.982821983537
+2024-12-29,Yorkshire and The Humber,District or Local Centre,90.2768540190815
+2024-12-29,Yorkshire and The Humber,Retail Parks,96.3872403965597
+2024-12-29,Yorkshire and The Humber,Town and City Centres,93.9498927675322
+2025-01-05,East (England),District or Local Centre,105.249167538599
+2025-01-05,East (England),Retail Parks,119.060139948252
+2025-01-05,East (England),Town and City Centres,104.534052459999
+2025-01-05,East Midlands (England),District or Local Centre,101.839748982664
+2025-01-05,East Midlands (England),Retail Parks,111.724178314722
+2025-01-05,East Midlands (England),Town and City Centres,97.0998125191288
+2025-01-05,London,District or Local Centre,96.8442331834937
+2025-01-05,London,Retail Parks,98.654698901652
+2025-01-05,London,Town and City Centres,102.536534827622
+2025-01-05,North East (England),District or Local Centre,95.4691916739299
+2025-01-05,North East (England),Retail Parks,103.57915595154
+2025-01-05,North East (England),Town and City Centres,97.0972330610189
+2025-01-05,North West (England),District or Local Centre,95.7687025547925
+2025-01-05,North West (England),Retail Parks,100.89079739067
+2025-01-05,North West (England),Town and City Centres,93.6107719658998
+2025-01-05,Northern Ireland,District or Local Centre,110.784067815698
+2025-01-05,Northern Ireland,Retail Parks,120.966626270675
+2025-01-05,Northern Ireland,Town and City Centres,95.5501442325703
+2025-01-05,Scotland,District or Local Centre,87.9817584688311
+2025-01-05,Scotland,Retail Parks,94.4931372502345
+2025-01-05,Scotland,Town and City Centres,67.9303297268059
+2025-01-05,South East (England),District or Local Centre,100.144833497778
+2025-01-05,South East (England),Retail Parks,108.72331927511
+2025-01-05,South East (England),Town and City Centres,103.922087660026
+2025-01-05,South West (England),District or Local Centre,96.1494621619783
+2025-01-05,South West (England),Retail Parks,109.660301761627
+2025-01-05,South West (England),Town and City Centres,90.900062921782
+2025-01-05,Wales,District or Local Centre,100.39925097589
+2025-01-05,Wales,Retail Parks,98.6621877165576
+2025-01-05,Wales,Town and City Centres,83.2464494112664
+2025-01-05,West Midlands (England),District or Local Centre,100.777586871084
+2025-01-05,West Midlands (England),Retail Parks,119.767027732909
+2025-01-05,West Midlands (England),Town and City Centres,99.3547497458111
+2025-01-05,Yorkshire and The Humber,District or Local Centre,95.0097218723732
+2025-01-05,Yorkshire and The Humber,Retail Parks,103.82773553232
+2025-01-05,Yorkshire and The Humber,Town and City Centres,90.362238596524
+2025-01-12,East (England),District or Local Centre,105.293767667226
+2025-01-12,East (England),Retail Parks,107.498702805528
+2025-01-12,East (England),Town and City Centres,96.0070998947969
+2025-01-12,East Midlands (England),District or Local Centre,106.165945271168
+2025-01-12,East Midlands (England),Retail Parks,104.378018479851
+2025-01-12,East Midlands (England),Town and City Centres,91.9288828076684
+2025-01-12,London,District or Local Centre,103.116356690371
+2025-01-12,London,Retail Parks,99.6971356583439
+2025-01-12,London,Town and City Centres,96.2909467648634
+2025-01-12,North East (England),District or Local Centre,98.5173596885712
+2025-01-12,North East (England),Retail Parks,98.7546169144805
+2025-01-12,North East (England),Town and City Centres,91.8328706950769
+2025-01-12,North West (England),District or Local Centre,96.5385163925703
+2025-01-12,North West (England),Retail Parks,96.7449075828757
+2025-01-12,North West (England),Town and City Centres,82.228344685773
+2025-01-12,Northern Ireland,District or Local Centre,111.096323066449
+2025-01-12,Northern Ireland,Retail Parks,103.214524849068
+2025-01-12,Northern Ireland,Town and City Centres,80.8166935151538
+2025-01-12,Scotland,District or Local Centre,93.6992460594774
+2025-01-12,Scotland,Retail Parks,92.6687836531824
+2025-01-12,Scotland,Town and City Centres,68.1218385019326
+2025-01-12,South East (England),District or Local Centre,102.98661029092
+2025-01-12,South East (England),Retail Parks,105.023727482585
+2025-01-12,South East (England),Town and City Centres,93.5509905969728
+2025-01-12,South West (England),District or Local Centre,101.965852663084
+2025-01-12,South West (England),Retail Parks,101.795428095626
+2025-01-12,South West (England),Town and City Centres,82.998052038123
+2025-01-12,Wales,District or Local Centre,101.617665998623
+2025-01-12,Wales,Retail Parks,97.5600684371048
+2025-01-12,Wales,Town and City Centres,79.965631456134
+2025-01-12,West Midlands (England),District or Local Centre,101.563414632551
+2025-01-12,West Midlands (England),Retail Parks,107.992502868984
+2025-01-12,West Midlands (England),Town and City Centres,90.6980713141766
+2025-01-12,Yorkshire and The Humber,District or Local Centre,94.5713885437569
+2025-01-12,Yorkshire and The Humber,Retail Parks,96.4736308925139
+2025-01-12,Yorkshire and The Humber,Town and City Centres,77.4935637157101
+2025-01-19,East (England),District or Local Centre,108.134795860751
+2025-01-19,East (England),Retail Parks,106.943074819027
+2025-01-19,East (England),Town and City Centres,98.8329755020495
+2025-01-19,East Midlands (England),District or Local Centre,112.421244181402
+2025-01-19,East Midlands (England),Retail Parks,105.105980333053
+2025-01-19,East Midlands (England),Town and City Centres,98.4461908490066
+2025-01-19,London,District or Local Centre,107.19638050393
+2025-01-19,London,Retail Parks,100.404963085727
+2025-01-19,London,Town and City Centres,102.08406205628
+2025-01-19,North East (England),District or Local Centre,101.881100883763
+2025-01-19,North East (England),Retail Parks,96.7402944626166
+2025-01-19,North East (England),Town and City Centres,99.8203778157547
+2025-01-19,North West (England),District or Local Centre,104.647624352083
+2025-01-19,North West (England),Retail Parks,102.585532014459
+2025-01-19,North West (England),Town and City Centres,92.2077817761213
+2025-01-19,Northern Ireland,District or Local Centre,120.100535952865
+2025-01-19,Northern Ireland,Retail Parks,106.833562981778
+2025-01-19,Northern Ireland,Town and City Centres,92.0331172966695
+2025-01-19,Scotland,District or Local Centre,106.316596702567
+2025-01-19,Scotland,Retail Parks,97.6933733878608
+2025-01-19,Scotland,Town and City Centres,89.4664423994236
+2025-01-19,South East (England),District or Local Centre,106.863756578383
+2025-01-19,South East (England),Retail Parks,106.548017971058
+2025-01-19,South East (England),Town and City Centres,95.5305638899123
+2025-01-19,South West (England),District or Local Centre,108.069500695853
+2025-01-19,South West (England),Retail Parks,103.960878986195
+2025-01-19,South West (England),Town and City Centres,89.7759140243204
+2025-01-19,Wales,District or Local Centre,108.770642405846
+2025-01-19,Wales,Retail Parks,105.560710524358
+2025-01-19,Wales,Town and City Centres,88.2943292915845
+2025-01-19,West Midlands (England),District or Local Centre,105.894133336298
+2025-01-19,West Midlands (England),Retail Parks,107.323373133362
+2025-01-19,West Midlands (England),Town and City Centres,95.569900124743
+2025-01-19,Yorkshire and The Humber,District or Local Centre,101.039900715201
+2025-01-19,Yorkshire and The Humber,Retail Parks,97.9222631036195
+2025-01-19,Yorkshire and The Humber,Town and City Centres,87.0603819251382
+2025-01-26,East (England),District or Local Centre,109.819342718984
+2025-01-26,East (England),Retail Parks,105.618317698458
+2025-01-26,East (England),Town and City Centres,97.5474939133539
+2025-01-26,East Midlands (England),District or Local Centre,111.600083150037
+2025-01-26,East Midlands (England),Retail Parks,103.737891146414
+2025-01-26,East Midlands (England),Town and City Centres,99.6281037377934
+2025-01-26,London,District or Local Centre,110.129207625209
+2025-01-26,London,Retail Parks,103.772505694793
+2025-01-26,London,Town and City Centres,104.495866461324
+2025-01-26,North East (England),District or Local Centre,101.766418900856
+2025-01-26,North East (England),Retail Parks,95.576504185274
+2025-01-26,North East (England),Town and City Centres,95.3504032032348
+2025-01-26,North West (England),District or Local Centre,105.908526327754
+2025-01-26,North West (England),Retail Parks,103.829138698203
+2025-01-26,North West (England),Town and City Centres,92.430814376901
+2025-01-26,Northern Ireland,District or Local Centre,114.950883784738
+2025-01-26,Northern Ireland,Retail Parks,100.453209821206
+2025-01-26,Northern Ireland,Town and City Centres,82.5175139549695
+2025-01-26,Scotland,District or Local Centre,99.4706767969628
+2025-01-26,Scotland,Retail Parks,89.654220245945
+2025-01-26,Scotland,Town and City Centres,80.4111290923944
+2025-01-26,South East (England),District or Local Centre,105.718037752421
+2025-01-26,South East (England),Retail Parks,103.245576624086
+2025-01-26,South East (England),Town and City Centres,94.633154449286
+2025-01-26,South West (England),District or Local Centre,107.749610708593
+2025-01-26,South West (England),Retail Parks,101.003994267601
+2025-01-26,South West (England),Town and City Centres,89.6323799912754
+2025-01-26,Wales,District or Local Centre,108.017356159852
+2025-01-26,Wales,Retail Parks,106.457283579402
+2025-01-26,Wales,Town and City Centres,89.5689645564259
+2025-01-26,West Midlands (England),District or Local Centre,105.349645936031
+2025-01-26,West Midlands (England),Retail Parks,106.815230256176
+2025-01-26,West Midlands (England),Town and City Centres,95.6213975726401
+2025-01-26,Yorkshire and The Humber,District or Local Centre,104.981362873485
+2025-01-26,Yorkshire and The Humber,Retail Parks,101.216014433578
+2025-01-26,Yorkshire and The Humber,Town and City Centres,88.136989672353
+2025-02-02,East (England),District or Local Centre,112.25049573043
+2025-02-02,East (England),Retail Parks,106.106570322815
+2025-02-02,East (England),Town and City Centres,102.199175092834
+2025-02-02,East Midlands (England),District or Local Centre,113.959628698082
+2025-02-02,East Midlands (England),Retail Parks,108.447684562285
+2025-02-02,East Midlands (England),Town and City Centres,106.200395787544
+2025-02-02,London,District or Local Centre,112.409107256288
+2025-02-02,London,Retail Parks,105.105223194432
+2025-02-02,London,Town and City Centres,108.774803799198
+2025-02-02,North East (England),District or Local Centre,106.663735026092
+2025-02-02,North East (England),Retail Parks,100.291767139954
+2025-02-02,North East (England),Town and City Centres,108.870635806555
+2025-02-02,North West (England),District or Local Centre,111.210830291282
+2025-02-02,North West (England),Retail Parks,107.604029862586
+2025-02-02,North West (England),Town and City Centres,101.011277470762
+2025-02-02,Northern Ireland,District or Local Centre,131.311011348687
+2025-02-02,Northern Ireland,Retail Parks,111.183049177969
+2025-02-02,Northern Ireland,Town and City Centres,98.8903457835388
+2025-02-02,Scotland,District or Local Centre,111.646762779423
+2025-02-02,Scotland,Retail Parks,101.084995262965
+2025-02-02,Scotland,Town and City Centres,101.298854087562
+2025-02-02,South East (England),District or Local Centre,109.176025481688
+2025-02-02,South East (England),Retail Parks,107.553305036364
+2025-02-02,South East (England),Town and City Centres,100.780830487287
+2025-02-02,South West (England),District or Local Centre,111.250935310523
+2025-02-02,South West (England),Retail Parks,104.717962387657
+2025-02-02,South West (England),Town and City Centres,95.8469613603971
+2025-02-02,Wales,District or Local Centre,111.473392688213
+2025-02-02,Wales,Retail Parks,106.700023882514
+2025-02-02,Wales,Town and City Centres,96.3839063619295
+2025-02-02,West Midlands (England),District or Local Centre,108.873934652355
+2025-02-02,West Midlands (England),Retail Parks,110.694204113349
+2025-02-02,West Midlands (England),Town and City Centres,102.610154530648
+2025-02-02,Yorkshire and The Humber,District or Local Centre,108.640508650627
+2025-02-02,Yorkshire and The Humber,Retail Parks,103.733160673591
+2025-02-02,Yorkshire and The Humber,Town and City Centres,96.887299221416
+2025-02-09,East (England),District or Local Centre,109.955373111296
+2025-02-09,East (England),Retail Parks,103.411555837113
+2025-02-09,East (England),Town and City Centres,99.1951996638319
+2025-02-09,East Midlands (England),District or Local Centre,111.826460213687
+2025-02-09,East Midlands (England),Retail Parks,104.437905652418
+2025-02-09,East Midlands (England),Town and City Centres,103.422000318226
+2025-02-09,London,District or Local Centre,109.431124040828
+2025-02-09,London,Retail Parks,102.29536280088
+2025-02-09,London,Town and City Centres,105.46406206065
+2025-02-09,North East (England),District or Local Centre,104.804305082547
+2025-02-09,North East (England),Retail Parks,98.6107367393474
+2025-02-09,North East (England),Town and City Centres,105.819034353772
+2025-02-09,North West (England),District or Local Centre,108.150156653496
+2025-02-09,North West (England),Retail Parks,105.422109115268
+2025-02-09,North West (England),Town and City Centres,97.1966970826372
+2025-02-09,Northern Ireland,District or Local Centre,127.538353646988
+2025-02-09,Northern Ireland,Retail Parks,107.619348019766
+2025-02-09,Northern Ireland,Town and City Centres,96.2559472520886
+2025-02-09,Scotland,District or Local Centre,110.149475973917
+2025-02-09,Scotland,Retail Parks,97.759072969383
+2025-02-09,Scotland,Town and City Centres,98.3019407844252
+2025-02-09,South East (England),District or Local Centre,107.20381268201
+2025-02-09,South East (England),Retail Parks,104.472004278393
+2025-02-09,South East (England),Town and City Centres,98.1136682610288
+2025-02-09,South West (England),District or Local Centre,111.067090490259
+2025-02-09,South West (England),Retail Parks,102.924870121037
+2025-02-09,South West (England),Town and City Centres,94.9198199592717
+2025-02-09,Wales,District or Local Centre,109.598052759687
+2025-02-09,Wales,Retail Parks,103.21944114918
+2025-02-09,Wales,Town and City Centres,94.7151271240966
+2025-02-09,West Midlands (England),District or Local Centre,105.855545040063
+2025-02-09,West Midlands (England),Retail Parks,107.285599680545
+2025-02-09,West Midlands (England),Town and City Centres,98.3690630571353
+2025-02-09,Yorkshire and The Humber,District or Local Centre,106.649435225726
+2025-02-09,Yorkshire and The Humber,Retail Parks,100.523981092303
+2025-02-09,Yorkshire and The Humber,Town and City Centres,93.4413756905475
+2025-02-16,East (England),District or Local Centre,113.727205989262
+2025-02-16,East (England),Retail Parks,108.683459173593
+2025-02-16,East (England),Town and City Centres,103.462817802753
+2025-02-16,East Midlands (England),District or Local Centre,113.755562835416
+2025-02-16,East Midlands (England),Retail Parks,108.760428685689
+2025-02-16,East Midlands (England),Town and City Centres,106.767752900893
+2025-02-16,London,District or Local Centre,113.243754206812
+2025-02-16,London,Retail Parks,105.10736812603
+2025-02-16,London,Town and City Centres,111.096812787042
+2025-02-16,North East (England),District or Local Centre,107.587518171162
+2025-02-16,North East (England),Retail Parks,101.297107097846
+2025-02-16,North East (England),Town and City Centres,106.535218131468
+2025-02-16,North West (England),District or Local Centre,111.325699064568
+2025-02-16,North West (England),Retail Parks,108.481445660718
+2025-02-16,North West (England),Town and City Centres,101.785064044896
+2025-02-16,Northern Ireland,District or Local Centre,123.612127789182
+2025-02-16,Northern Ireland,Retail Parks,119.77134762134
+2025-02-16,Northern Ireland,Town and City Centres,102.33844078972
+2025-02-16,Scotland,District or Local Centre,111.705079694925
+2025-02-16,Scotland,Retail Parks,104.608016301114
+2025-02-16,Scotland,Town and City Centres,102.523979508119
+2025-02-16,South East (England),District or Local Centre,110.947244855877
+2025-02-16,South East (England),Retail Parks,108.226881218169
+2025-02-16,South East (England),Town and City Centres,103.454475324482
+2025-02-16,South West (England),District or Local Centre,112.807181714059
+2025-02-16,South West (England),Retail Parks,106.890283363539
+2025-02-16,South West (England),Town and City Centres,98.5254591983403
+2025-02-16,Wales,District or Local Centre,113.999171663095
+2025-02-16,Wales,Retail Parks,112.598221731521
+2025-02-16,Wales,Town and City Centres,100.036577371272
+2025-02-16,West Midlands (England),District or Local Centre,108.299361461803
+2025-02-16,West Midlands (England),Retail Parks,112.405701273145
+2025-02-16,West Midlands (England),Town and City Centres,101.870038316655
+2025-02-16,Yorkshire and The Humber,District or Local Centre,108.295927002465
+2025-02-16,Yorkshire and The Humber,Retail Parks,104.367903475444
+2025-02-16,Yorkshire and The Humber,Town and City Centres,98.1679367912495
+2025-02-23,East (England),District or Local Centre,115.042909783752
+2025-02-23,East (England),Retail Parks,114.748116771128
+2025-02-23,East (England),Town and City Centres,111.790584732214
+2025-02-23,East Midlands (England),District or Local Centre,112.544772050269
+2025-02-23,East Midlands (England),Retail Parks,111.741479053463
+2025-02-23,East Midlands (England),Town and City Centres,111.619483413076
+2025-02-23,London,District or Local Centre,112.482606690613
+2025-02-23,London,Retail Parks,108.823104631193
+2025-02-23,London,Town and City Centres,115.935059779497
+2025-02-23,North East (England),District or Local Centre,108.691628847976
+2025-02-23,North East (England),Retail Parks,98.639877027982
+2025-02-23,North East (England),Town and City Centres,110.356511345339
+2025-02-23,North West (England),District or Local Centre,109.162739369269
+2025-02-23,North West (England),Retail Parks,108.698596054594
+2025-02-23,North West (England),Town and City Centres,107.150162789701
+2025-02-23,Northern Ireland,District or Local Centre,126.596468956197
+2025-02-23,Northern Ireland,Retail Parks,107.923701379551
+2025-02-23,Northern Ireland,Town and City Centres,98.3284007043045
+2025-02-23,Scotland,District or Local Centre,110.629618578214
+2025-02-23,Scotland,Retail Parks,100.228044199632
+2025-02-23,Scotland,Town and City Centres,99.6177343317737
+2025-02-23,South East (England),District or Local Centre,111.144297233807
+2025-02-23,South East (England),Retail Parks,108.574387858028
+2025-02-23,South East (England),Town and City Centres,109.343927360184
+2025-02-23,South West (England),District or Local Centre,110.075247684934
+2025-02-23,South West (England),Retail Parks,109.491297662934
+2025-02-23,South West (England),Town and City Centres,105.072540974544
+2025-02-23,Wales,District or Local Centre,113.707307988448
+2025-02-23,Wales,Retail Parks,107.347983885176
+2025-02-23,Wales,Town and City Centres,103.580833457453
+2025-02-23,West Midlands (England),District or Local Centre,107.516803894933
+2025-02-23,West Midlands (England),Retail Parks,115.340338809884
+2025-02-23,West Midlands (England),Town and City Centres,108.331478432145
+2025-02-23,Yorkshire and The Humber,District or Local Centre,108.077291008046
+2025-02-23,Yorkshire and The Humber,Retail Parks,108.91477168356
+2025-02-23,Yorkshire and The Humber,Town and City Centres,105.705748501315
+2025-03-02,East (England),District or Local Centre,118.257687055169
+2025-03-02,East (England),Retail Parks,110.944471326533
+2025-03-02,East (England),Town and City Centres,106.625689901477
+2025-03-02,East Midlands (England),District or Local Centre,117.758518797459
+2025-03-02,East Midlands (England),Retail Parks,107.606602494234
+2025-03-02,East Midlands (England),Town and City Centres,110.330035428192
+2025-03-02,London,District or Local Centre,115.426384647856
+2025-03-02,London,Retail Parks,110.187281127605
+2025-03-02,London,Town and City Centres,111.474019083383
+2025-03-02,North East (England),District or Local Centre,108.238437287937
+2025-03-02,North East (England),Retail Parks,107.536771401721
+2025-03-02,North East (England),Town and City Centres,116.240743118873
+2025-03-02,North West (England),District or Local Centre,113.384649429433
+2025-03-02,North West (England),Retail Parks,109.082415385466
+2025-03-02,North West (England),Town and City Centres,104.302413999914
+2025-03-02,Northern Ireland,District or Local Centre,128.485357276315
+2025-03-02,Northern Ireland,Retail Parks,114.226582775813
+2025-03-02,Northern Ireland,Town and City Centres,100.958303675121
+2025-03-02,Scotland,District or Local Centre,113.798656961436
+2025-03-02,Scotland,Retail Parks,103.039795855213
+2025-03-02,Scotland,Town and City Centres,102.203323937757
+2025-03-02,South East (England),District or Local Centre,114.797085313827
+2025-03-02,South East (England),Retail Parks,106.742080120589
+2025-03-02,South East (England),Town and City Centres,105.979884458264
+2025-03-02,South West (England),District or Local Centre,116.147182486207
+2025-03-02,South West (England),Retail Parks,106.728149350159
+2025-03-02,South West (England),Town and City Centres,102.630050076089
+2025-03-02,Wales,District or Local Centre,111.9394480163
+2025-03-02,Wales,Retail Parks,114.497077328447
+2025-03-02,Wales,Town and City Centres,108.452412434685
+2025-03-02,West Midlands (England),District or Local Centre,111.747127624576
+2025-03-02,West Midlands (England),Retail Parks,111.841797584658
+2025-03-02,West Midlands (England),Town and City Centres,105.033939371757
+2025-03-02,Yorkshire and The Humber,District or Local Centre,111.528414188556
+2025-03-02,Yorkshire and The Humber,Retail Parks,104.457931465965
+2025-03-02,Yorkshire and The Humber,Town and City Centres,100.65289543238
+2025-03-09,East (England),District or Local Centre,116.607928297265
+2025-03-09,East (England),Retail Parks,105.738193342789
+2025-03-09,East (England),Town and City Centres,102.192397509765
+2025-03-09,East Midlands (England),District or Local Centre,113.080785049536
+2025-03-09,East Midlands (England),Retail Parks,100.62641982505
+2025-03-09,East Midlands (England),Town and City Centres,103.414701556047
+2025-03-09,London,District or Local Centre,111.988723988624
+2025-03-09,London,Retail Parks,104.400970653046
+2025-03-09,London,Town and City Centres,104.216102393867
+2025-03-09,North East (England),District or Local Centre,106.596507656802
+2025-03-09,North East (England),Retail Parks,97.916833616237
+2025-03-09,North East (England),Town and City Centres,101.906365968264
+2025-03-09,North West (England),District or Local Centre,110.063349163183
+2025-03-09,North West (England),Retail Parks,105.360409556861
+2025-03-09,North West (England),Town and City Centres,96.8194426594696
+2025-03-09,Northern Ireland,District or Local Centre,126.028266778601
+2025-03-09,Northern Ireland,Retail Parks,105.018510217972
+2025-03-09,Northern Ireland,Town and City Centres,97.5087101487281
+2025-03-09,Scotland,District or Local Centre,110.080953598202
+2025-03-09,Scotland,Retail Parks,97.5400743643089
+2025-03-09,Scotland,Town and City Centres,96.2616867898308
+2025-03-09,South East (England),District or Local Centre,112.568141416047
+2025-03-09,South East (England),Retail Parks,103.227524331106
+2025-03-09,South East (England),Town and City Centres,100.156771141145
+2025-03-09,South West (England),District or Local Centre,112.413753798694
+2025-03-09,South West (England),Retail Parks,102.160916634263
+2025-03-09,South West (England),Town and City Centres,97.1709321469998
+2025-03-09,Wales,District or Local Centre,113.114315125673
+2025-03-09,Wales,Retail Parks,103.744073417196
+2025-03-09,Wales,Town and City Centres,96.4274749759106
+2025-03-09,West Midlands (England),District or Local Centre,105.989950037967
+2025-03-09,West Midlands (England),Retail Parks,105.366348530253
+2025-03-09,West Midlands (England),Town and City Centres,97.2288840247681
+2025-03-09,Yorkshire and The Humber,District or Local Centre,107.88766496758
+2025-03-09,Yorkshire and The Humber,Retail Parks,99.9056070159995
+2025-03-09,Yorkshire and The Humber,Town and City Centres,93.2875745838025
+2025-03-16,East (England),District or Local Centre,116.983461380303
+2025-03-16,East (England),Retail Parks,110.800970555217
+2025-03-16,East (England),Town and City Centres,105.488562075507
+2025-03-16,East Midlands (England),District or Local Centre,116.103136519518
+2025-03-16,East Midlands (England),Retail Parks,107.659835536516
+2025-03-16,East Midlands (England),Town and City Centres,107.781794259572
+2025-03-16,London,District or Local Centre,115.377299136063
+2025-03-16,London,Retail Parks,109.272110312402
+2025-03-16,London,Town and City Centres,109.236889705229
+2025-03-16,North East (England),District or Local Centre,107.530572634823
+2025-03-16,North East (England),Retail Parks,98.8329314401859
+2025-03-16,North East (England),Town and City Centres,105.088856180419
+2025-03-16,North West (England),District or Local Centre,113.300911058991
+2025-03-16,North West (England),Retail Parks,107.038317028357
+2025-03-16,North West (England),Town and City Centres,102.162318468063
+2025-03-16,Northern Ireland,District or Local Centre,128.470000460704
+2025-03-16,Northern Ireland,Retail Parks,109.190918095744
+2025-03-16,Northern Ireland,Town and City Centres,103.970329299816
+2025-03-16,Scotland,District or Local Centre,114.659803413678
+2025-03-16,Scotland,Retail Parks,101.382071631587
+2025-03-16,Scotland,Town and City Centres,101.061347823722
+2025-03-16,South East (England),District or Local Centre,114.038152155401
+2025-03-16,South East (England),Retail Parks,107.306214276205
+2025-03-16,South East (England),Town and City Centres,103.714860197093
+2025-03-16,South West (England),District or Local Centre,112.991026534323
+2025-03-16,South West (England),Retail Parks,102.972960718226
+2025-03-16,South West (England),Town and City Centres,102.071996188508
+2025-03-16,Wales,District or Local Centre,116.53328960011
+2025-03-16,Wales,Retail Parks,108.788765039132
+2025-03-16,Wales,Town and City Centres,105.46542931803
+2025-03-16,West Midlands (England),District or Local Centre,110.443955077991
+2025-03-16,West Midlands (England),Retail Parks,109.278599000622
+2025-03-16,West Midlands (England),Town and City Centres,100.846898938599
+2025-03-16,Yorkshire and The Humber,District or Local Centre,110.737362273475
+2025-03-16,Yorkshire and The Humber,Retail Parks,103.263014500872
+2025-03-16,Yorkshire and The Humber,Town and City Centres,96.5271320727094
+2025-03-23,East (England),District or Local Centre,109.244001059699
+2025-03-23,East (England),Retail Parks,107.69645386844
+2025-03-23,East (England),Town and City Centres,104.605970147006
+2025-03-23,East Midlands (England),District or Local Centre,107.477408548564
+2025-03-23,East Midlands (England),Retail Parks,105.578423583302
+2025-03-23,East Midlands (England),Town and City Centres,106.277762666637
+2025-03-23,London,District or Local Centre,108.271817012304
+2025-03-23,London,Retail Parks,105.828780120202
+2025-03-23,London,Town and City Centres,108.594994484464
+2025-03-23,North East (England),District or Local Centre,96.9568938108111
+2025-03-23,North East (England),Retail Parks,98.4541076879367
+2025-03-23,North East (England),Town and City Centres,103.993177320518
+2025-03-23,North West (England),District or Local Centre,100.181497488211
+2025-03-23,North West (England),Retail Parks,104.757035953214
+2025-03-23,North West (England),Town and City Centres,101.722946921989
+2025-03-23,Northern Ireland,District or Local Centre,115.314328420859
+2025-03-23,Northern Ireland,Retail Parks,107.348196844686
+2025-03-23,Northern Ireland,Town and City Centres,103.357434533398
+2025-03-23,Scotland,District or Local Centre,100.926169813026
+2025-03-23,Scotland,Retail Parks,101.330654567787
+2025-03-23,Scotland,Town and City Centres,99.7451119928279
+2025-03-23,South East (England),District or Local Centre,103.837595060178
+2025-03-23,South East (England),Retail Parks,104.124497638534
+2025-03-23,South East (England),Town and City Centres,102.647174175871
+2025-03-23,South West (England),District or Local Centre,98.518762283132
+2025-03-23,South West (England),Retail Parks,102.118322105324
+2025-03-23,South West (England),Town and City Centres,97.2139521513018
+2025-03-23,Wales,District or Local Centre,101.227587881079
+2025-03-23,Wales,Retail Parks,111.047815924547
+2025-03-23,Wales,Town and City Centres,99.9757839564152
+2025-03-23,West Midlands (England),District or Local Centre,104.609273879451
+2025-03-23,West Midlands (England),Retail Parks,108.292891755674
+2025-03-23,West Midlands (England),Town and City Centres,100.123381075582
+2025-03-23,Yorkshire and The Humber,District or Local Centre,102.041097906472
+2025-03-23,Yorkshire and The Humber,Retail Parks,102.086285008612
+2025-03-23,Yorkshire and The Humber,Town and City Centres,96.8935291396639
+2025-03-30,East (England),District or Local Centre,108.004117483875
+2025-03-30,East (England),Retail Parks,112.165977892131
+2025-03-30,East (England),Town and City Centres,107.093719665609
+2025-03-30,East Midlands (England),District or Local Centre,109.120274786928
+2025-03-30,East Midlands (England),Retail Parks,109.610826536139
+2025-03-30,East Midlands (England),Town and City Centres,108.144299447776
+2025-03-30,London,District or Local Centre,107.787596812637
+2025-03-30,London,Retail Parks,106.429360967679
+2025-03-30,London,Town and City Centres,109.071937053194
+2025-03-30,North East (England),District or Local Centre,98.759378218016
+2025-03-30,North East (England),Retail Parks,103.972549848106
+2025-03-30,North East (England),Town and City Centres,108.937314985857
+2025-03-30,North West (England),District or Local Centre,100.734122468935
+2025-03-30,North West (England),Retail Parks,108.601639605668
+2025-03-30,North West (England),Town and City Centres,100.239900612603
+2025-03-30,Northern Ireland,District or Local Centre,117.669040147835
+2025-03-30,Northern Ireland,Retail Parks,107.464404491149
+2025-03-30,Northern Ireland,Town and City Centres,98.1590679204286
+2025-03-30,Scotland,District or Local Centre,100.133545736499
+2025-03-30,Scotland,Retail Parks,106.020081219917
+2025-03-30,Scotland,Town and City Centres,97.9684589912485
+2025-03-30,South East (England),District or Local Centre,103.120887411309
+2025-03-30,South East (England),Retail Parks,107.748495454207
+2025-03-30,South East (England),Town and City Centres,105.253399859327
+2025-03-30,South West (England),District or Local Centre,100.371458459344
+2025-03-30,South West (England),Retail Parks,106.480826278901
+2025-03-30,South West (England),Town and City Centres,99.1482441204319
+2025-03-30,Wales,District or Local Centre,102.168964050734
+2025-03-30,Wales,Retail Parks,115.65009376823
+2025-03-30,Wales,Town and City Centres,100.739754536455
+2025-03-30,West Midlands (England),District or Local Centre,109.821637046334
+2025-03-30,West Midlands (England),Retail Parks,115.245905177841
+2025-03-30,West Midlands (England),Town and City Centres,104.098047736006
+2025-03-30,Yorkshire and The Humber,District or Local Centre,102.567522436723
+2025-03-30,Yorkshire and The Humber,Retail Parks,105.302739579033
+2025-03-30,Yorkshire and The Humber,Town and City Centres,99.3189141875486
+2025-04-06,East (England),District or Local Centre,113.214304510054
+2025-04-06,East (England),Retail Parks,112.286728541166
+2025-04-06,East (England),Town and City Centres,110.813106640751
+2025-04-06,East Midlands (England),District or Local Centre,112.431583518444
+2025-04-06,East Midlands (England),Retail Parks,108.647308470841
+2025-04-06,East Midlands (England),Town and City Centres,111.685172272684
+2025-04-06,London,District or Local Centre,112.920575712502
+2025-04-06,London,Retail Parks,110.029986143742
+2025-04-06,London,Town and City Centres,116.129070315929
+2025-04-06,North East (England),District or Local Centre,102.032164737109
+2025-04-06,North East (England),Retail Parks,103.083771044752
+2025-04-06,North East (England),Town and City Centres,108.060607257988
+2025-04-06,North West (England),District or Local Centre,104.875190010085
+2025-04-06,North West (England),Retail Parks,110.92458791506
+2025-04-06,North West (England),Town and City Centres,107.961166088335
+2025-04-06,Northern Ireland,District or Local Centre,113.819598368082
+2025-04-06,Northern Ireland,Retail Parks,106.612215083753
+2025-04-06,Northern Ireland,Town and City Centres,100.267485857715
+2025-04-06,Scotland,District or Local Centre,105.024391049909
+2025-04-06,Scotland,Retail Parks,106.412374373355
+2025-04-06,Scotland,Town and City Centres,104.37714756304
+2025-04-06,South East (England),District or Local Centre,108.113913164647
+2025-04-06,South East (England),Retail Parks,108.321655756312
+2025-04-06,South East (England),Town and City Centres,110.541697774196
+2025-04-06,South West (England),District or Local Centre,104.154065636278
+2025-04-06,South West (England),Retail Parks,106.133199962077
+2025-04-06,South West (England),Town and City Centres,104.005484045408
+2025-04-06,Wales,District or Local Centre,107.404905718768
+2025-04-06,Wales,Retail Parks,117.793647251358
+2025-04-06,Wales,Town and City Centres,108.688493529048
+2025-04-06,West Midlands (England),District or Local Centre,110.961953902029
+2025-04-06,West Midlands (England),Retail Parks,117.005068837621
+2025-04-06,West Midlands (England),Town and City Centres,108.773675526072
+2025-04-06,Yorkshire and The Humber,District or Local Centre,104.420621690389
+2025-04-06,Yorkshire and The Humber,Retail Parks,105.734692058804
+2025-04-06,Yorkshire and The Humber,Town and City Centres,101.901994041083
+2025-04-13,East (England),District or Local Centre,112.745111156901
+2025-04-13,East (England),Retail Parks,114.41823999804
+2025-04-13,East (England),Town and City Centres,113.924770334067
+2025-04-13,East Midlands (England),District or Local Centre,110.52207121953
+2025-04-13,East Midlands (England),Retail Parks,108.58475964616
+2025-04-13,East Midlands (England),Town and City Centres,111.314395154011
+2025-04-13,London,District or Local Centre,111.960445065164
+2025-04-13,London,Retail Parks,110.201580671592
+2025-04-13,London,Town and City Centres,117.138340218013
+2025-04-13,North East (England),District or Local Centre,101.890591806486
+2025-04-13,North East (England),Retail Parks,100.249877975041
+2025-04-13,North East (England),Town and City Centres,109.232843694125
+2025-04-13,North West (England),District or Local Centre,101.750566319945
+2025-04-13,North West (England),Retail Parks,110.841253446561
+2025-04-13,North West (England),Town and City Centres,109.152636764769
+2025-04-13,Northern Ireland,District or Local Centre,116.071931324321
+2025-04-13,Northern Ireland,Retail Parks,106.009042061634
+2025-04-13,Northern Ireland,Town and City Centres,102.019255984715
+2025-04-13,Scotland,District or Local Centre,103.869716122975
+2025-04-13,Scotland,Retail Parks,106.911310325784
+2025-04-13,Scotland,Town and City Centres,107.272335650752
+2025-04-13,South East (England),District or Local Centre,103.94878890201
+2025-04-13,South East (England),Retail Parks,110.54772913437
+2025-04-13,South East (England),Town and City Centres,109.588970053579
+2025-04-13,South West (England),District or Local Centre,101.647341511977
+2025-04-13,South West (England),Retail Parks,107.16096472486
+2025-04-13,South West (England),Town and City Centres,104.574795504209
+2025-04-13,Wales,District or Local Centre,110.368016929946
+2025-04-13,Wales,Retail Parks,120.06444363531
+2025-04-13,Wales,Town and City Centres,112.568126620524
+2025-04-13,West Midlands (England),District or Local Centre,111.909329276548
+2025-04-13,West Midlands (England),Retail Parks,117.537494648761
+2025-04-13,West Midlands (England),Town and City Centres,109.882360251461
+2025-04-13,Yorkshire and The Humber,District or Local Centre,103.613649678626
+2025-04-13,Yorkshire and The Humber,Retail Parks,107.092386905747
+2025-04-13,Yorkshire and The Humber,Town and City Centres,105.585043835262
+2025-04-20,East (England),District or Local Centre,113.377986982114
+2025-04-20,East (England),Retail Parks,114.506615473058
+2025-04-20,East (England),Town and City Centres,115.696731774138
+2025-04-20,East Midlands (England),District or Local Centre,108.841112686802
+2025-04-20,East Midlands (England),Retail Parks,107.570670190694
+2025-04-20,East Midlands (England),Town and City Centres,112.03307993653
+2025-04-20,London,District or Local Centre,107.335391703995
+2025-04-20,London,Retail Parks,103.211248593282
+2025-04-20,London,Town and City Centres,115.499737714359
+2025-04-20,North East (England),District or Local Centre,98.6929417589527
+2025-04-20,North East (England),Retail Parks,104.373228816831
+2025-04-20,North East (England),Town and City Centres,112.611255445466
+2025-04-20,North West (England),District or Local Centre,100.606946327083
+2025-04-20,North West (England),Retail Parks,112.674611753525
+2025-04-20,North West (England),Town and City Centres,113.568575161719
+2025-04-20,Northern Ireland,District or Local Centre,105.045737715827
+2025-04-20,Northern Ireland,Retail Parks,114.918294957142
+2025-04-20,Northern Ireland,Town and City Centres,102.091184954857
+2025-04-20,Scotland,District or Local Centre,103.733157345842
+2025-04-20,Scotland,Retail Parks,112.342475731622
+2025-04-20,Scotland,Town and City Centres,108.987953523076
+2025-04-20,South East (England),District or Local Centre,103.909378426424
+2025-04-20,South East (England),Retail Parks,108.261857535817
+2025-04-20,South East (England),Town and City Centres,110.933895735847
+2025-04-20,South West (England),District or Local Centre,99.6838788315559
+2025-04-20,South West (England),Retail Parks,110.973862073419
+2025-04-20,South West (England),Town and City Centres,111.205102896211
+2025-04-20,Wales,District or Local Centre,106.563597094706
+2025-04-20,Wales,Retail Parks,122.80701754386
+2025-04-20,Wales,Town and City Centres,115.439602248951
+2025-04-20,West Midlands (England),District or Local Centre,107.502742058169
+2025-04-20,West Midlands (England),Retail Parks,119.567368053732
+2025-04-20,West Midlands (England),Town and City Centres,108.5787513018
+2025-04-20,Yorkshire and The Humber,District or Local Centre,103.281804107809
+2025-04-20,Yorkshire and The Humber,Retail Parks,108.328225684713
+2025-04-20,Yorkshire and The Humber,Town and City Centres,110.086159769368
+2025-04-27,East (England),District or Local Centre,110.654257126878
+2025-04-27,East (England),Retail Parks,112.995482350718
+2025-04-27,East (England),Town and City Centres,109.709490197732
+2025-04-27,East Midlands (England),District or Local Centre,106.608360061427
+2025-04-27,East Midlands (England),Retail Parks,109.228879457768
+2025-04-27,East Midlands (England),Town and City Centres,108.31655023519
+2025-04-27,London,District or Local Centre,108.016404867608
+2025-04-27,London,Retail Parks,106.388607267314
+2025-04-27,London,Town and City Centres,110.365668349912
+2025-04-27,North East (England),District or Local Centre,94.1491625051607
+2025-04-27,North East (England),Retail Parks,103.721214858633
+2025-04-27,North East (England),Town and City Centres,106.866967628493
+2025-04-27,North West (England),District or Local Centre,99.7150240874509
+2025-04-27,North West (England),Retail Parks,110.509518158501
+2025-04-27,North West (England),Town and City Centres,107.528488197747
+2025-04-27,Northern Ireland,District or Local Centre,97.6539904685364
+2025-04-27,Northern Ireland,Retail Parks,117.065369567984
+2025-04-27,Northern Ireland,Town and City Centres,98.0047203386656
+2025-04-27,Scotland,District or Local Centre,102.466708330863
+2025-04-27,Scotland,Retail Parks,106.819902212362
+2025-04-27,Scotland,Town and City Centres,102.654010870445
+2025-04-27,South East (England),District or Local Centre,103.391693679263
+2025-04-27,South East (England),Retail Parks,109.587572801513
+2025-04-27,South East (England),Town and City Centres,108.531656209855
+2025-04-27,South West (England),District or Local Centre,99.1167175610411
+2025-04-27,South West (England),Retail Parks,112.332764948275
+2025-04-27,South West (England),Town and City Centres,105.741160293742
+2025-04-27,Wales,District or Local Centre,99.0122036078056
+2025-04-27,Wales,Retail Parks,120.001800976442
+2025-04-27,Wales,Town and City Centres,108.5739992644
+2025-04-27,West Midlands (England),District or Local Centre,101.754721016429
+2025-04-27,West Midlands (England),Retail Parks,119.836279063074
+2025-04-27,West Midlands (England),Town and City Centres,107.137248359423
+2025-04-27,Yorkshire and The Humber,District or Local Centre,100.962069131428
+2025-04-27,Yorkshire and The Humber,Retail Parks,106.845037275226
+2025-04-27,Yorkshire and The Humber,Town and City Centres,103.079059220045
+2025-05-04,East (England),District or Local Centre,112.545748581939
+2025-05-04,East (England),Retail Parks,110.683719924995
+2025-05-04,East (England),Town and City Centres,108.14047971733
+2025-05-04,East Midlands (England),District or Local Centre,112.748837912934
+2025-05-04,East Midlands (England),Retail Parks,106.95183607417
+2025-05-04,East Midlands (England),Town and City Centres,110.960161896277
+2025-05-04,London,District or Local Centre,108.498434900082
+2025-05-04,London,Retail Parks,104.693396327591
+2025-05-04,London,Town and City Centres,108.800584478589
+2025-05-04,North East (England),District or Local Centre,101.86370085877
+2025-05-04,North East (England),Retail Parks,101.890840478775
+2025-05-04,North East (England),Town and City Centres,111.448074206518
+2025-05-04,North West (England),District or Local Centre,101.712920251389
+2025-05-04,North West (England),Retail Parks,107.268288109694
+2025-05-04,North West (England),Town and City Centres,106.213854260378
+2025-05-04,Northern Ireland,District or Local Centre,111.797617646005
+2025-05-04,Northern Ireland,Retail Parks,111.813890687341
+2025-05-04,Northern Ireland,Town and City Centres,102.034241186828
+2025-05-04,Scotland,District or Local Centre,102.589173853417
+2025-05-04,Scotland,Retail Parks,102.557046756202
+2025-05-04,Scotland,Town and City Centres,101.270105657116
+2025-05-04,South East (England),District or Local Centre,108.13840396019
+2025-05-04,South East (England),Retail Parks,107.886144188177
+2025-05-04,South East (England),Town and City Centres,108.012831247913
+2025-05-04,South West (England),District or Local Centre,106.753171782762
+2025-05-04,South West (England),Retail Parks,107.154094639547
+2025-05-04,South West (England),Town and City Centres,104.896842452301
+2025-05-04,Wales,District or Local Centre,109.270053582464
+2025-05-04,Wales,Retail Parks,112.253687107749
+2025-05-04,Wales,Town and City Centres,104.820005896961
+2025-05-04,West Midlands (England),District or Local Centre,107.731001640984
+2025-05-04,West Midlands (England),Retail Parks,114.126192112184
+2025-05-04,West Midlands (England),Town and City Centres,108.265085028245
+2025-05-04,Yorkshire and The Humber,District or Local Centre,105.163913315427
+2025-05-04,Yorkshire and The Humber,Retail Parks,104.727106063885
+2025-05-04,Yorkshire and The Humber,Town and City Centres,103.216117421499
+2025-05-11,East (England),District or Local Centre,111.891018693698
+2025-05-11,East (England),Retail Parks,109.267962315297
+2025-05-11,East (England),Town and City Centres,106.174227562623
+2025-05-11,East Midlands (England),District or Local Centre,110.161282774338
+2025-05-11,East Midlands (England),Retail Parks,104.155770528325
+2025-05-11,East Midlands (England),Town and City Centres,108.068392321118
+2025-05-11,London,District or Local Centre,105.274379958836
+2025-05-11,London,Retail Parks,102.688600260538
+2025-05-11,London,Town and City Centres,105.948542200897
+2025-05-11,North East (England),District or Local Centre,97.5888310821392
+2025-05-11,North East (England),Retail Parks,98.2391980592568
+2025-05-11,North East (England),Town and City Centres,104.941503426157
+2025-05-11,North West (England),District or Local Centre,97.5325173950175
+2025-05-11,North West (England),Retail Parks,104.064718830305
+2025-05-11,North West (England),Town and City Centres,102.448539176627
+2025-05-11,Northern Ireland,District or Local Centre,105.762389110994
+2025-05-11,Northern Ireland,Retail Parks,110.402797837431
+2025-05-11,Northern Ireland,Town and City Centres,99.4238189787585
+2025-05-11,Scotland,District or Local Centre,104.098124042023
+2025-05-11,Scotland,Retail Parks,99.3777583112351
+2025-05-11,Scotland,Town and City Centres,101.541667753947
+2025-05-11,South East (England),District or Local Centre,106.15211599066
+2025-05-11,South East (England),Retail Parks,105.240354998341
+2025-05-11,South East (England),Town and City Centres,105.335512931188
+2025-05-11,South West (England),District or Local Centre,103.879217629983
+2025-05-11,South West (England),Retail Parks,106.941121994853
+2025-05-11,South West (England),Town and City Centres,103.25685555933
+2025-05-11,Wales,District or Local Centre,105.81123740006
+2025-05-11,Wales,Retail Parks,110.826609035421
+2025-05-11,Wales,Town and City Centres,104.46841731437
+2025-05-11,West Midlands (England),District or Local Centre,105.981774551476
+2025-05-11,West Midlands (England),Retail Parks,112.300475226011
+2025-05-11,West Midlands (England),Town and City Centres,105.476562064426
+2025-05-11,Yorkshire and The Humber,District or Local Centre,101.027164637857
+2025-05-11,Yorkshire and The Humber,Retail Parks,102.984746166535
+2025-05-11,Yorkshire and The Humber,Town and City Centres,99.9446316015718
+2025-05-18,East (England),District or Local Centre,112.385188118883
+2025-05-18,East (England),Retail Parks,107.146950914861
+2025-05-18,East (England),Town and City Centres,103.053527091882
+2025-05-18,East Midlands (England),District or Local Centre,110.125367182509
+2025-05-18,East Midlands (England),Retail Parks,102.319230569607
+2025-05-18,East Midlands (England),Town and City Centres,106.693792110817
+2025-05-18,London,District or Local Centre,108.494118982379
+2025-05-18,London,Retail Parks,104.656217513223
+2025-05-18,London,Town and City Centres,108.287592654779
+2025-05-18,North East (England),District or Local Centre,97.2977761186239
+2025-05-18,North East (England),Retail Parks,95.731311968645
+2025-05-18,North East (England),Town and City Centres,102.258695458901
+2025-05-18,North West (England),District or Local Centre,99.9691350502032
+2025-05-18,North West (England),Retail Parks,104.168886915928
+2025-05-18,North West (England),Town and City Centres,102.694330206057
+2025-05-18,Northern Ireland,District or Local Centre,103.376963752796
+2025-05-18,Northern Ireland,Retail Parks,104.686488370935
+2025-05-18,Northern Ireland,Town and City Centres,97.4547634211216
+2025-05-18,Scotland,District or Local Centre,102.631453617155
+2025-05-18,Scotland,Retail Parks,96.4631725280532
+2025-05-18,Scotland,Town and City Centres,101.569531617303
+2025-05-18,South East (England),District or Local Centre,105.925505756041
+2025-05-18,South East (England),Retail Parks,102.815706397507
+2025-05-18,South East (England),Town and City Centres,103.533563177906
+2025-05-18,South West (England),District or Local Centre,103.988145685989
+2025-05-18,South West (England),Retail Parks,103.434630451241
+2025-05-18,South West (England),Town and City Centres,104.261593790645
+2025-05-18,Wales,District or Local Centre,106.999076228306
+2025-05-18,Wales,Retail Parks,105.580286355254
+2025-05-18,Wales,Town and City Centres,100.918081886703
+2025-05-18,West Midlands (England),District or Local Centre,106.341822976518
+2025-05-18,West Midlands (England),Retail Parks,110.613261000169
+2025-05-18,West Midlands (England),Town and City Centres,105.372715971146
+2025-05-18,Yorkshire and The Humber,District or Local Centre,101.50724399777
+2025-05-18,Yorkshire and The Humber,Retail Parks,101.381520436354
+2025-05-18,Yorkshire and The Humber,Town and City Centres,96.4309577097575
+2025-05-25,East (England),District or Local Centre,112.88024954664
+2025-05-25,East (England),Retail Parks,109.558463876743
+2025-05-25,East (England),Town and City Centres,106.312791483138
+2025-05-25,East Midlands (England),District or Local Centre,109.954496033504
+2025-05-25,East Midlands (England),Retail Parks,101.494118414241
+2025-05-25,East Midlands (England),Town and City Centres,108.786103935347
+2025-05-25,London,District or Local Centre,108.159731985376
+2025-05-25,London,Retail Parks,105.094498536442
+2025-05-25,London,Town and City Centres,108.073044966967
+2025-05-25,North East (England),District or Local Centre,98.3148866704736
+2025-05-25,North East (England),Retail Parks,96.9133149263843
+2025-05-25,North East (England),Town and City Centres,108.440925539937
+2025-05-25,North West (England),District or Local Centre,99.7068191750733
+2025-05-25,North West (England),Retail Parks,104.732195871258
+2025-05-25,North West (England),Town and City Centres,106.684284367905
+2025-05-25,Northern Ireland,District or Local Centre,100.843089177028
+2025-05-25,Northern Ireland,Retail Parks,107.868364405045
+2025-05-25,Northern Ireland,Town and City Centres,100.62113662758
+2025-05-25,Scotland,District or Local Centre,101.528291965581
+2025-05-25,Scotland,Retail Parks,102.676067737221
+2025-05-25,Scotland,Town and City Centres,104.05251144077
+2025-05-25,South East (England),District or Local Centre,105.17276567235
+2025-05-25,South East (England),Retail Parks,103.712679704935
+2025-05-25,South East (England),Town and City Centres,104.816904056278
+2025-05-25,South West (England),District or Local Centre,102.743056640751
+2025-05-25,South West (England),Retail Parks,105.340392116989
+2025-05-25,South West (England),Town and City Centres,107.148356696144
+2025-05-25,Wales,District or Local Centre,108.499162860857
+2025-05-25,Wales,Retail Parks,107.73362775383
+2025-05-25,Wales,Town and City Centres,107.886020452931
+2025-05-25,West Midlands (England),District or Local Centre,105.925854223881
+2025-05-25,West Midlands (England),Retail Parks,111.421792764045
+2025-05-25,West Midlands (England),Town and City Centres,107.597320600554
+2025-05-25,Yorkshire and The Humber,District or Local Centre,100.518075323992
+2025-05-25,Yorkshire and The Humber,Retail Parks,102.283619088844
+2025-05-25,Yorkshire and The Humber,Town and City Centres,102.729405058382
+2025-06-01,East (England),District or Local Centre,111.576141785593
+2025-06-01,East (England),Retail Parks,113.614110675845
+2025-06-01,East (England),Town and City Centres,111.62716967378
+2025-06-01,East Midlands (England),District or Local Centre,105.954805125264
+2025-06-01,East Midlands (England),Retail Parks,106.585858908483
+2025-06-01,East Midlands (England),Town and City Centres,110.252668549099
+2025-06-01,London,District or Local Centre,102.780874609772
+2025-06-01,London,Retail Parks,103.818264235554
+2025-06-01,London,Town and City Centres,109.599567059371
+2025-06-01,North East (England),District or Local Centre,95.8124467124235
+2025-06-01,North East (England),Retail Parks,106.62977991797
+2025-06-01,North East (England),Town and City Centres,110.612526465872
+2025-06-01,North West (England),District or Local Centre,95.6178769596166
+2025-06-01,North West (England),Retail Parks,107.896501795297
+2025-06-01,North West (England),Town and City Centres,115.013066015508
+2025-06-01,Northern Ireland,District or Local Centre,101.861757945872
+2025-06-01,Northern Ireland,Retail Parks,112.472400683965
+2025-06-01,Northern Ireland,Town and City Centres,101.313452965197
+2025-06-01,Scotland,District or Local Centre,102.544950192494
+2025-06-01,Scotland,Retail Parks,108.202449927873
+2025-06-01,Scotland,Town and City Centres,107.677909661817
+2025-06-01,South East (England),District or Local Centre,102.73719828114
+2025-06-01,South East (England),Retail Parks,106.610072728175
+2025-06-01,South East (England),Town and City Centres,112.325928390919
+2025-06-01,South West (England),District or Local Centre,99.6967479689743
+2025-06-01,South West (England),Retail Parks,112.140402559519
+2025-06-01,South West (England),Town and City Centres,115.153293945236
+2025-06-01,Wales,District or Local Centre,104.270382508193
+2025-06-01,Wales,Retail Parks,114.17799128484
+2025-06-01,Wales,Town and City Centres,108.689506752629
+2025-06-01,West Midlands (England),District or Local Centre,104.132806526785
+2025-06-01,West Midlands (England),Retail Parks,118.824490148324
+2025-06-01,West Midlands (England),Town and City Centres,111.746057146846
+2025-06-01,Yorkshire and The Humber,District or Local Centre,98.447755195612
+2025-06-01,Yorkshire and The Humber,Retail Parks,108.70197825142
+2025-06-01,Yorkshire and The Humber,Town and City Centres,107.337597712374
+2025-06-08,East (England),District or Local Centre,108.410424655665
+2025-06-08,East (England),Retail Parks,105.610442656129
+2025-06-08,East (England),Town and City Centres,100.485952706025
+2025-06-08,East Midlands (England),District or Local Centre,105.883518117239
+2025-06-08,East Midlands (England),Retail Parks,97.524264286085
+2025-06-08,East Midlands (England),Town and City Centres,101.627477990583
+2025-06-08,London,District or Local Centre,103.421434097
+2025-06-08,London,Retail Parks,100.054624258032
+2025-06-08,London,Town and City Centres,104.39667638977
+2025-06-08,North East (England),District or Local Centre,94.7170360481063
+2025-06-08,North East (England),Retail Parks,95.3579520205148
+2025-06-08,North East (England),Town and City Centres,98.6234453872825
+2025-06-08,North West (England),District or Local Centre,94.3200528782471
+2025-06-08,North West (England),Retail Parks,100.980542202899
+2025-06-08,North West (England),Town and City Centres,97.2553335046909
+2025-06-08,Northern Ireland,District or Local Centre,99.8244204081842
+2025-06-08,Northern Ireland,Retail Parks,104.692022068385
+2025-06-08,Northern Ireland,Town and City Centres,94.5626194133293
+2025-06-08,Scotland,District or Local Centre,97.0728796212511
+2025-06-08,Scotland,Retail Parks,98.2370612291535
+2025-06-08,Scotland,Town and City Centres,96.9189201381871
+2025-06-08,South East (England),District or Local Centre,100.549353879328
+2025-06-08,South East (England),Retail Parks,99.204119533258
+2025-06-08,South East (England),Town and City Centres,99.8473345124482
+2025-06-08,South West (England),District or Local Centre,98.2457527250398
+2025-06-08,South West (England),Retail Parks,103.665465317748
+2025-06-08,South West (England),Town and City Centres,97.6437501382068
+2025-06-08,Wales,District or Local Centre,103.342904608759
+2025-06-08,Wales,Retail Parks,102.054679210859
+2025-06-08,Wales,Town and City Centres,95.9492334456998
+2025-06-08,West Midlands (England),District or Local Centre,104.873505602824
+2025-06-08,West Midlands (England),Retail Parks,109.226435661017
+2025-06-08,West Midlands (England),Town and City Centres,100.379165920096
+2025-06-08,Yorkshire and The Humber,District or Local Centre,97.7999841506593
+2025-06-08,Yorkshire and The Humber,Retail Parks,97.5930698453519
+2025-06-08,Yorkshire and The Humber,Town and City Centres,93.6099728531312
+2025-06-15,East (England),District or Local Centre,111.878976658969
+2025-06-15,East (England),Retail Parks,103.900683466174
+2025-06-15,East (England),Town and City Centres,104.246381711972
+2025-06-15,East Midlands (England),District or Local Centre,106.891875566623
+2025-06-15,East Midlands (England),Retail Parks,96.6578965229508
+2025-06-15,East Midlands (England),Town and City Centres,104.829201666259
+2025-06-15,London,District or Local Centre,106.785530905224
+2025-06-15,London,Retail Parks,102.237449647731
+2025-06-15,London,Town and City Centres,110.598896106265
+2025-06-15,North East (England),District or Local Centre,95.8717649794442
+2025-06-15,North East (England),Retail Parks,96.6273758441577
+2025-06-15,North East (England),Town and City Centres,111.25544546631
+2025-06-15,North West (England),District or Local Centre,96.1951166774738
+2025-06-15,North West (England),Retail Parks,103.426889629106
+2025-06-15,North West (England),Town and City Centres,101.675288094932
+2025-06-15,Northern Ireland,District or Local Centre,98.5651615281055
+2025-06-15,Northern Ireland,Retail Parks,105.43907122422
+2025-06-15,Northern Ireland,Town and City Centres,97.1850297830892
+2025-06-15,Scotland,District or Local Centre,96.684100184573
+2025-06-15,Scotland,Retail Parks,99.7900469894833
+2025-06-15,Scotland,Town and City Centres,97.0378944118801
+2025-06-15,South East (England),District or Local Centre,102.443027231231
+2025-06-15,South East (England),Retail Parks,98.3488921533452
+2025-06-15,South East (England),Town and City Centres,103.933756359711
+2025-06-15,South West (England),District or Local Centre,99.5363433632939
+2025-06-15,South West (England),Retail Parks,102.871283455598
+2025-06-15,South West (England),Town and City Centres,103.624334848415
+2025-06-15,Wales,District or Local Centre,101.171994800194
+2025-06-15,Wales,Retail Parks,103.409326708872
+2025-06-15,Wales,Town and City Centres,98.5714560732115
+2025-06-15,West Midlands (England),District or Local Centre,104.474541862088
+2025-06-15,West Midlands (England),Retail Parks,109.743572217446
+2025-06-15,West Midlands (England),Town and City Centres,103.418792142256
+2025-06-15,Yorkshire and The Humber,District or Local Centre,99.4202962128566
+2025-06-15,Yorkshire and The Humber,Retail Parks,97.8358726076653
+2025-06-15,Yorkshire and The Humber,Town and City Centres,97.9249699795814
+2025-06-22,East (England),District or Local Centre,112.769641227645
+2025-06-22,East (England),Retail Parks,103.324055366798
+2025-06-22,East (England),Town and City Centres,102.517721497063
+2025-06-22,East Midlands (England),District or Local Centre,104.577496596181
+2025-06-22,East Midlands (England),Retail Parks,94.7348528705253
+2025-06-22,East Midlands (England),Town and City Centres,102.319400645113
+2025-06-22,London,District or Local Centre,108.147943732543
+2025-06-22,London,Retail Parks,104.482478053775
+2025-06-22,London,Town and City Centres,111.420491401597
+2025-06-22,North East (England),District or Local Centre,95.8709740692173
+2025-06-22,North East (England),Retail Parks,91.2855966838352
+2025-06-22,North East (England),Town and City Centres,98.6868317676074
+2025-06-22,North West (England),District or Local Centre,95.5814374958221
+2025-06-22,North West (England),Retail Parks,102.107160113559
+2025-06-22,North West (England),Town and City Centres,100.880617315683
+2025-06-22,Northern Ireland,District or Local Centre,102.839475206421
+2025-06-22,Northern Ireland,Retail Parks,104.797162319947
+2025-06-22,Northern Ireland,Town and City Centres,98.9308058292436
+2025-06-22,Scotland,District or Local Centre,99.3710520663141
+2025-06-22,Scotland,Retail Parks,96.1870438520903
+2025-06-22,Scotland,Town and City Centres,100.160858525436
+2025-06-22,South East (England),District or Local Centre,101.355861111854
+2025-06-22,South East (England),Retail Parks,96.8133189817604
+2025-06-22,South East (England),Town and City Centres,102.954233847224
+2025-06-22,South West (England),District or Local Centre,98.8446272270502
+2025-06-22,South West (England),Retail Parks,100.557438722274
+2025-06-22,South West (England),Town and City Centres,103.216247891718
+2025-06-22,Wales,District or Local Centre,104.268529405497
+2025-06-22,Wales,Retail Parks,103.264465560241
+2025-06-22,Wales,Town and City Centres,103.716605417301
+2025-06-22,West Midlands (England),District or Local Centre,103.739075097403
+2025-06-22,West Midlands (England),Retail Parks,107.498749878585
+2025-06-22,West Midlands (England),Town and City Centres,102.0092091056
+2025-06-22,Yorkshire and The Humber,District or Local Centre,98.5160347213771
+2025-06-22,Yorkshire and The Humber,Retail Parks,96.3999716275424
+2025-06-22,Yorkshire and The Humber,Town and City Centres,97.3592155286942
+2025-06-29,East (England),District or Local Centre,113.107710202636
+2025-06-29,East (England),Retail Parks,105.172065299851
+2025-06-29,East (England),Town and City Centres,106.696854523698
+2025-06-29,East Midlands (England),District or Local Centre,104.124198293248
+2025-06-29,East Midlands (England),Retail Parks,98.4225718745883
+2025-06-29,East Midlands (England),Town and City Centres,106.192123857075
+2025-06-29,London,District or Local Centre,107.774520226162
+2025-06-29,London,Retail Parks,104.483908008174
+2025-06-29,London,Town and City Centres,114.314263423049
+2025-06-29,North East (England),District or Local Centre,97.8253132399954
+2025-06-29,North East (England),Retail Parks,96.4088236793986
+2025-06-29,North East (England),Town and City Centres,105.605825619952
+2025-06-29,North West (England),District or Local Centre,96.448262356417
+2025-06-29,North West (England),Retail Parks,105.011045823541
+2025-06-29,North West (England),Town and City Centres,103.251777834897
+2025-06-29,Northern Ireland,District or Local Centre,104.252302242607
+2025-06-29,Northern Ireland,Retail Parks,109.273923557503
+2025-06-29,Northern Ireland,Town and City Centres,102.853931742404
+2025-06-29,Scotland,District or Local Centre,98.7699018623507
+2025-06-29,Scotland,Retail Parks,103.064552219265
+2025-06-29,Scotland,Town and City Centres,103.726990751409
+2025-06-29,South East (England),District or Local Centre,101.166409325645
+2025-06-29,South East (England),Retail Parks,98.6557811339999
+2025-06-29,South East (England),Town and City Centres,105.99155315795
+2025-06-29,South West (England),District or Local Centre,98.5835675822752
+2025-06-29,South West (England),Retail Parks,103.367303615176
+2025-06-29,South West (England),Town and City Centres,105.791417308114
+2025-06-29,Wales,District or Local Centre,103.508757300066
+2025-06-29,Wales,Retail Parks,109.830199242807
+2025-06-29,Wales,Town and City Centres,106.518168618642
+2025-06-29,West Midlands (England),District or Local Centre,104.842438754161
+2025-06-29,West Midlands (England),Retail Parks,110.039464264515
+2025-06-29,West Midlands (England),Town and City Centres,106.475442314134
+2025-06-29,Yorkshire and The Humber,District or Local Centre,100.136346783574
+2025-06-29,Yorkshire and The Humber,Retail Parks,99.7882978162301
+2025-06-29,Yorkshire and The Humber,Town and City Centres,100.360868014509
+2025-07-06,East (England),District or Local Centre,109.717654425715
+2025-07-06,East (England),Retail Parks,106.556322740235
+2025-07-06,East (England),Town and City Centres,104.861635641653
+2025-07-06,East Midlands (England),District or Local Centre,102.386645494607
+2025-07-06,East Midlands (England),Retail Parks,98.9389323847205
+2025-07-06,East Midlands (England),Town and City Centres,103.68426917251
+2025-07-06,London,District or Local Centre,108.13370764579
+2025-07-06,London,Retail Parks,104.782768477513
+2025-07-06,London,Town and City Centres,114.99024157589
+2025-07-06,North East (England),District or Local Centre,97.3199216049783
+2025-07-06,North East (England),Retail Parks,99.1334406667298
+2025-07-06,North East (England),Town and City Centres,105.279015321394
+2025-07-06,North West (England),District or Local Centre,96.5139016554376
+2025-07-06,North West (England),Retail Parks,105.348390162366
+2025-07-06,North West (England),Town and City Centres,102.650152079853
+2025-07-06,Northern Ireland,District or Local Centre,97.0499557211817
+2025-07-06,Northern Ireland,Retail Parks,116.213180160588
+2025-07-06,Northern Ireland,Town and City Centres,98.2684598958528
+2025-07-06,Scotland,District or Local Centre,94.8762758040202
+2025-07-06,Scotland,Retail Parks,101.204968411832
+2025-07-06,Scotland,Town and City Centres,101.482844042419
+2025-07-06,South East (England),District or Local Centre,99.6730338043354
+2025-07-06,South East (England),Retail Parks,98.7009118664491
+2025-07-06,South East (England),Town and City Centres,105.872057029689
+2025-07-06,South West (England),District or Local Centre,98.3707672028194
+2025-07-06,South West (England),Retail Parks,103.670961385998
+2025-07-06,South West (England),Town and City Centres,105.860973016004
+2025-07-06,Wales,District or Local Centre,104.022066746906
+2025-07-06,Wales,Retail Parks,106.102961040181
+2025-07-06,Wales,Town and City Centres,106.837334046643
+2025-07-06,West Midlands (England),District or Local Centre,103.799573697432
+2025-07-06,West Midlands (England),Retail Parks,110.141092839952
+2025-07-06,West Midlands (England),Town and City Centres,104.901152563956
+2025-07-06,Yorkshire and The Humber,District or Local Centre,97.7592994591412
+2025-07-06,Yorkshire and The Humber,Retail Parks,101.828022894391
+2025-07-06,Yorkshire and The Humber,Town and City Centres,100.225367292618
+2025-07-13,East (England),District or Local Centre,109.655214245638
+2025-07-13,East (England),Retail Parks,100.978167757652
+2025-07-13,East (England),Town and City Centres,104.503176803797
+2025-07-13,East Midlands (England),District or Local Centre,102.850827310216
+2025-07-13,East Midlands (England),Retail Parks,92.7346213067913
+2025-07-13,East Midlands (England),Town and City Centres,98.8724385602364
+2025-07-13,London,District or Local Centre,105.709772313439
+2025-07-13,London,Retail Parks,98.7819648431412
+2025-07-13,London,Town and City Centres,111.22309441999
+2025-07-13,North East (England),District or Local Centre,96.6816570518347
+2025-07-13,North East (England),Retail Parks,90.3348947671327
+2025-07-13,North East (England),Town and City Centres,102.657947334973
+2025-07-13,North West (England),District or Local Centre,95.693651738633
+2025-07-13,North West (England),Retail Parks,98.6191318311227
+2025-07-13,North West (England),Town and City Centres,100.253555669794
+2025-07-13,Northern Ireland,District or Local Centre,85.9725727273193
+2025-07-13,Northern Ireland,Retail Parks,99.185993105013
+2025-07-13,Northern Ireland,Town and City Centres,87.4746188139213
+2025-07-13,Scotland,District or Local Centre,94.7061848004735
+2025-07-13,Scotland,Retail Parks,86.7986688693483
+2025-07-13,Scotland,Town and City Centres,101.508938771593
+2025-07-13,South East (England),District or Local Centre,98.7091661728628
+2025-07-13,South East (England),Retail Parks,95.2134345164355
+2025-07-13,South East (England),Town and City Centres,101.69185341088
+2025-07-13,South West (England),District or Local Centre,96.6527373574513
+2025-07-13,South West (England),Retail Parks,97.6307823790556
+2025-07-13,South West (England),Town and City Centres,101.495045663523
+2025-07-13,Wales,District or Local Centre,102.568307681759
+2025-07-13,Wales,Retail Parks,99.2749112236069
+2025-07-13,Wales,Town and City Centres,103.96991131254
+2025-07-13,West Midlands (England),District or Local Centre,101.256343359968
+2025-07-13,West Midlands (England),Retail Parks,104.687325747465
+2025-07-13,West Midlands (England),Town and City Centres,99.2172813518378
+2025-07-13,Yorkshire and The Humber,District or Local Centre,95.1105491513527
+2025-07-13,Yorkshire and The Humber,Retail Parks,93.6918569227887
+2025-07-13,Yorkshire and The Humber,Town and City Centres,96.9017059073642
+2025-07-20,East (England),District or Local Centre,108.060313645945
+2025-07-20,East (England),Retail Parks,105.130940078803
+2025-07-20,East (England),Town and City Centres,102.492493826751
+2025-07-20,East Midlands (England),District or Local Centre,101.0202204782
+2025-07-20,East Midlands (England),Retail Parks,94.4380786598049
+2025-07-20,East Midlands (England),Town and City Centres,99.566307551348
+2025-07-20,London,District or Local Centre,102.852119460222
+2025-07-20,London,Retail Parks,100.645195424718
+2025-07-20,London,Town and City Centres,106.268069689109
+2025-07-20,North East (England),District or Local Centre,95.9113104907914
+2025-07-20,North East (England),Retail Parks,96.5381337102144
+2025-07-20,North East (England),Town and City Centres,100.767057521905
+2025-07-20,North West (England),District or Local Centre,95.9743080061363
+2025-07-20,North West (England),Retail Parks,103.731380956311
+2025-07-20,North West (England),Town and City Centres,98.5857644690057
+2025-07-20,Northern Ireland,District or Local Centre,86.5970832288217
+2025-07-20,Northern Ireland,Retail Parks,111.332459009136
+2025-07-20,Northern Ireland,Town and City Centres,93.6769939684561
+2025-07-20,Scotland,District or Local Centre,93.8537858855569
+2025-07-20,Scotland,Retail Parks,96.1508614738606
+2025-07-20,Scotland,Town and City Centres,95.5381109096755
+2025-07-20,South East (England),District or Local Centre,96.5435605394168
+2025-07-20,South East (England),Retail Parks,98.4493080330447
+2025-07-20,South East (England),Town and City Centres,101.745226907589
+2025-07-20,South West (England),District or Local Centre,98.5638042640968
+2025-07-20,South West (England),Retail Parks,102.599228077214
+2025-07-20,South West (England),Town and City Centres,102.909479075995
+2025-07-20,Wales,District or Local Centre,103.048261280068
+2025-07-20,Wales,Retail Parks,107.322535305011
+2025-07-20,Wales,Town and City Centres,101.140991074513
+2025-07-20,West Midlands (England),District or Local Centre,101.770090931031
+2025-07-20,West Midlands (England),Retail Parks,109.258812906289
+2025-07-20,West Midlands (England),Town and City Centres,100.006767020013
+2025-07-20,Yorkshire and The Humber,District or Local Centre,96.6385246528004
+2025-07-20,Yorkshire and The Humber,Retail Parks,99.5282169547259
+2025-07-20,Yorkshire and The Humber,Town and City Centres,97.1392215405653
+2025-07-27,East (England),District or Local Centre,109.77206658264
+2025-07-27,East (England),Retail Parks,109.52696370743
+2025-07-27,East (England),Town and City Centres,111.164411363145
+2025-07-27,East Midlands (England),District or Local Centre,108.265919041903
+2025-07-27,East Midlands (England),Retail Parks,102.413719219657
+2025-07-27,East Midlands (England),Town and City Centres,110.086743355572
+2025-07-27,London,District or Local Centre,105.679947389607
+2025-07-27,London,Retail Parks,103.174784756114
+2025-07-27,London,Town and City Centres,114.513626727661
+2025-07-27,North East (England),District or Local Centre,99.3391154143658
+2025-07-27,North East (England),Retail Parks,102.621168962679
+2025-07-27,North East (England),Town and City Centres,110.037933044226
+2025-07-27,North West (England),District or Local Centre,100.782386659392
+2025-07-27,North West (England),Retail Parks,108.417342223412
+2025-07-27,North West (England),Town and City Centres,112.52302617487
+2025-07-27,Northern Ireland,District or Local Centre,97.5362548821876
+2025-07-27,Northern Ireland,Retail Parks,116.832954275058
+2025-07-27,Northern Ireland,Town and City Centres,102.217060652606
+2025-07-27,Scotland,District or Local Centre,101.700326866311
+2025-07-27,Scotland,Retail Parks,103.11882578661
+2025-07-27,Scotland,Town and City Centres,107.510284198138
+2025-07-27,South East (England),District or Local Centre,98.9864470189494
+2025-07-27,South East (England),Retail Parks,104.325329397933
+2025-07-27,South East (England),Town and City Centres,112.230850097185
+2025-07-27,South West (England),District or Local Centre,101.696520001397
+2025-07-27,South West (England),Retail Parks,104.689108029344
+2025-07-27,South West (England),Town and City Centres,114.568704354067
+2025-07-27,Wales,District or Local Centre,107.658780788143
+2025-07-27,Wales,Retail Parks,110.065109213561
+2025-07-27,Wales,Town and City Centres,104.253613915207
+2025-07-27,West Midlands (England),District or Local Centre,97.5384591235486
+2025-07-27,West Midlands (England),Retail Parks,107.824321067154
+2025-07-27,West Midlands (England),Town and City Centres,108.271043410646
+2025-07-27,Yorkshire and The Humber,District or Local Centre,101.682011281334
+2025-07-27,Yorkshire and The Humber,Retail Parks,105.229080314061
+2025-07-27,Yorkshire and The Humber,Town and City Centres,110.224775450384
+2025-08-03,East (England),District or Local Centre,108.733329586923
+2025-08-03,East (England),Retail Parks,108.742959493407
+2025-08-03,East (England),Town and City Centres,109.602178465811
+2025-08-03,East Midlands (England),District or Local Centre,107.466525035888
+2025-08-03,East Midlands (England),Retail Parks,103.65404910482
+2025-08-03,East Midlands (England),Town and City Centres,108.553516713922
+2025-08-03,London,District or Local Centre,102.298200410476
+2025-08-03,London,Retail Parks,101.414510891248
+2025-08-03,London,Town and City Centres,111.308410990347
+2025-08-03,North East (England),District or Local Centre,96.7275298449974
+2025-08-03,North East (England),Retail Parks,102.174958292962
+2025-08-03,North East (England),Town and City Centres,110.135070614074
+2025-08-03,North West (England),District or Local Centre,97.1237197018528
+2025-08-03,North West (England),Retail Parks,108.295545692529
+2025-08-03,North West (England),Town and City Centres,107.826757486184
+2025-08-03,Northern Ireland,District or Local Centre,97.464589742671
+2025-08-03,Northern Ireland,Retail Parks,118.758680987876
+2025-08-03,Northern Ireland,Town and City Centres,103.496796913048
+2025-08-03,Scotland,District or Local Centre,104.830973280161
+2025-08-03,Scotland,Retail Parks,103.970063842854
+2025-08-03,Scotland,Town and City Centres,116.416105666846
+2025-08-03,South East (England),District or Local Centre,98.2669243361094
+2025-08-03,South East (England),Retail Parks,102.200800167886
+2025-08-03,South East (England),Town and City Centres,111.811641256633
+2025-08-03,South West (England),District or Local Centre,100.814984088231
+2025-08-03,South West (England),Retail Parks,106.408003374586
+2025-08-03,South West (England),Town and City Centres,116.536769036854
+2025-08-03,Wales,District or Local Centre,108.839207205605
+2025-08-03,Wales,Retail Parks,112.478809163055
+2025-08-03,Wales,Town and City Centres,110.237712384328
+2025-08-03,West Midlands (England),District or Local Centre,94.9151090184773
+2025-08-03,West Midlands (England),Retail Parks,110.033168689045
+2025-08-03,West Midlands (England),Town and City Centres,107.32280941135
+2025-08-03,Yorkshire and The Humber,District or Local Centre,99.8586295414729
+2025-08-03,Yorkshire and The Humber,Retail Parks,105.858366874064
+2025-08-03,Yorkshire and The Humber,Town and City Centres,107.457523638646
+2025-08-10,East (England),District or Local Centre,103.375962136275
+2025-08-10,East (England),Retail Parks,102.648551735966
+2025-08-10,East (England),Town and City Centres,101.659227641695
+2025-08-10,East Midlands (England),District or Local Centre,103.289977046672
+2025-08-10,East Midlands (England),Retail Parks,96.7510543469437
+2025-08-10,East Midlands (England),Town and City Centres,99.5327332453265
+2025-08-10,London,District or Local Centre,93.3496925939303
+2025-08-10,London,Retail Parks,97.6058273501658
+2025-08-10,London,Town and City Centres,98.4885312025966
+2025-08-10,North East (England),District or Local Centre,93.6738254587675
+2025-08-10,North East (England),Retail Parks,98.8675355329395
+2025-08-10,North East (England),Town and City Centres,103.358490317525
+2025-08-10,North West (England),District or Local Centre,91.2675841528392
+2025-08-10,North West (England),Retail Parks,101.131986573535
+2025-08-10,North West (England),Town and City Centres,97.9070278027674
+2025-08-10,Northern Ireland,District or Local Centre,92.9496859531208
+2025-08-10,Northern Ireland,Retail Parks,111.033639346802
+2025-08-10,Northern Ireland,Town and City Centres,98.9907466376953
+2025-08-10,Scotland,District or Local Centre,100.724976454545
+2025-08-10,Scotland,Retail Parks,101.139268830309
+2025-08-10,Scotland,Town and City Centres,113.556300262761
+2025-08-10,South East (England),District or Local Centre,94.8227302732976
+2025-08-10,South East (England),Retail Parks,99.5414717583159
+2025-08-10,South East (England),Town and City Centres,102.992049077687
+2025-08-10,South West (England),District or Local Centre,94.6777843757641
+2025-08-10,South West (England),Retail Parks,101.714361088936
+2025-08-10,South West (England),Town and City Centres,105.022686016287
+2025-08-10,Wales,District or Local Centre,103.459650078618
+2025-08-10,Wales,Retail Parks,105.623353183226
+2025-08-10,Wales,Town and City Centres,96.3038616990341
+2025-08-10,West Midlands (England),District or Local Centre,91.9634313759475
+2025-08-10,West Midlands (England),Retail Parks,103.818536332665
+2025-08-10,West Midlands (England),Town and City Centres,99.0291667074532
+2025-08-10,Yorkshire and The Humber,District or Local Centre,91.4995174441806
+2025-08-10,Yorkshire and The Humber,Retail Parks,97.3675451822294
+2025-08-10,Yorkshire and The Humber,Town and City Centres,93.4869319677353
+2025-08-17,East (England),District or Local Centre,108.440306741845
+2025-08-17,East (England),Retail Parks,102.7413022345
+2025-08-17,East (England),Town and City Centres,105.494210061397
+2025-08-17,East Midlands (England),District or Local Centre,109.398348535787
+2025-08-17,East Midlands (England),Retail Parks,99.3075712025211
+2025-08-17,East Midlands (England),Town and City Centres,103.739253180922
+2025-08-17,London,District or Local Centre,98.8700734202018
+2025-08-17,London,Retail Parks,97.5214600406393
+2025-08-17,London,Town and City Centres,104.596148934548
+2025-08-17,North East (England),District or Local Centre,96.7821026506565
+2025-08-17,North East (England),Retail Parks,95.7713798655176
+2025-08-17,North East (England),Town and City Centres,103.968481328183
+2025-08-17,North West (England),District or Local Centre,97.4490203455282
+2025-08-17,North West (England),Retail Parks,103.530256421762
+2025-08-17,North West (England),Town and City Centres,104.476716788759
+2025-08-17,Northern Ireland,District or Local Centre,95.3811817581506
+2025-08-17,Northern Ireland,Retail Parks,112.007570098112
+2025-08-17,Northern Ireland,Town and City Centres,100.827932416738
+2025-08-17,Scotland,District or Local Centre,108.293054163779
+2025-08-17,Scotland,Retail Parks,98.3218041676387
+2025-08-17,Scotland,Town and City Centres,125.371020609086
+2025-08-17,South East (England),District or Local Centre,97.9933030341844
+2025-08-17,South East (England),Retail Parks,98.2056020778189
+2025-08-17,South East (England),Town and City Centres,106.440798095841
+2025-08-17,South West (England),District or Local Centre,102.012273480201
+2025-08-17,South West (England),Retail Parks,100.972391875162
+2025-08-17,South West (England),Town and City Centres,110.534071240323
+2025-08-17,Wales,District or Local Centre,110.234593535822
+2025-08-17,Wales,Retail Parks,106.408344002161
+2025-08-17,Wales,Town and City Centres,102.188664257221
+2025-08-17,West Midlands (England),District or Local Centre,104.720133476263
+2025-08-17,West Midlands (England),Retail Parks,100.384749597983
+2025-08-17,West Midlands (England),Town and City Centres,106.138793708459
+2025-08-17,Yorkshire and The Humber,District or Local Centre,97.7543465401738
+2025-08-17,Yorkshire and The Humber,Retail Parks,98.7361525128722
+2025-08-17,Yorkshire and The Humber,Town and City Centres,101.130262918125
+2025-08-24,East (England),District or Local Centre,110.256869980813
+2025-08-24,East (England),Retail Parks,107.456702579776
+2025-08-24,East (England),Town and City Centres,111.046933256621
+2025-08-24,East Midlands (England),District or Local Centre,109.118098084393
+2025-08-24,East Midlands (England),Retail Parks,103.413169588495
+2025-08-24,East Midlands (England),Town and City Centres,110.81467323685
+2025-08-24,London,District or Local Centre,99.6558925256615
+2025-08-24,London,Retail Parks,97.2576334540692
+2025-08-24,London,Town and City Centres,105.153492266124
+2025-08-24,North East (England),District or Local Centre,96.0101742691594
+2025-08-24,North East (England),Retail Parks,102.054754602344
+2025-08-24,North East (England),Town and City Centres,110.023115448825
+2025-08-24,North West (England),District or Local Centre,97.4864250931318
+2025-08-24,North West (England),Retail Parks,106.733825701151
+2025-08-24,North West (England),Town and City Centres,109.479822644904
+2025-08-24,Northern Ireland,District or Local Centre,98.3706418637031
+2025-08-24,Northern Ireland,Retail Parks,117.978429647337
+2025-08-24,Northern Ireland,Town and City Centres,103.847450642491
+2025-08-24,Scotland,District or Local Centre,107.974255025703
+2025-08-24,Scotland,Retail Parks,99.9747675520241
+2025-08-24,Scotland,Town and City Centres,125.148109702241
+2025-08-24,South East (England),District or Local Centre,98.4389229117022
+2025-08-24,South East (England),Retail Parks,99.3914120729222
+2025-08-24,South East (England),Town and City Centres,109.783664468701
+2025-08-24,South West (England),District or Local Centre,102.118443863903
+2025-08-24,South West (England),Retail Parks,102.362897142457
+2025-08-24,South West (England),Town and City Centres,114.09347402617
+2025-08-24,Wales,District or Local Centre,112.399944036299
+2025-08-24,Wales,Retail Parks,110.998876347307
+2025-08-24,Wales,Town and City Centres,110.157667721432
+2025-08-24,West Midlands (England),District or Local Centre,108.950457205907
+2025-08-24,West Midlands (England),Retail Parks,103.008205832941
+2025-08-24,West Midlands (England),Town and City Centres,110.403718711576
+2025-08-24,Yorkshire and The Humber,District or Local Centre,98.6387963557837
+2025-08-24,Yorkshire and The Humber,Retail Parks,103.059221085809
+2025-08-24,Yorkshire and The Humber,Town and City Centres,107.568883427327
+2025-08-31,East (England),District or Local Centre,109.131162734273
+2025-08-31,East (England),Retail Parks,113.494235031513
+2025-08-31,East (England),Town and City Centres,113.001889439547
+2025-08-31,East Midlands (England),District or Local Centre,108.715952291034
+2025-08-31,East Midlands (England),Retail Parks,108.0537600494
+2025-08-31,East Midlands (England),Town and City Centres,111.208806394494
+2025-08-31,London,District or Local Centre,101.22147556846
+2025-08-31,London,Retail Parks,100.385658701344
+2025-08-31,London,Town and City Centres,106.237591682541
+2025-08-31,North East (England),District or Local Centre,95.692228357928
+2025-08-31,North East (England),Retail Parks,106.504112423234
+2025-08-31,North East (England),Town and City Centres,112.207064370927
+2025-08-31,North West (England),District or Local Centre,96.3809338107305
+2025-08-31,North West (England),Retail Parks,108.814783534712
+2025-08-31,North West (England),Town and City Centres,111.549500921047
+2025-08-31,Northern Ireland,District or Local Centre,102.235440459066
+2025-08-31,Northern Ireland,Retail Parks,121.553198200442
+2025-08-31,Northern Ireland,Town and City Centres,103.541752519387
+2025-08-31,Scotland,District or Local Centre,102.451643127692
+2025-08-31,Scotland,Retail Parks,103.471127890425
+2025-08-31,Scotland,Town and City Centres,106.1272635519
+2025-08-31,South East (England),District or Local Centre,96.9219011050416
+2025-08-31,South East (England),Retail Parks,99.2154022163703
+2025-08-31,South East (England),Town and City Centres,112.442399300742
+2025-08-31,South West (England),District or Local Centre,97.5912651648996
+2025-08-31,South West (England),Retail Parks,107.108752076483
+2025-08-31,South West (England),Town and City Centres,112.026101482984
+2025-08-31,Wales,District or Local Centre,106.046581442474
+2025-08-31,Wales,Retail Parks,119.236385988403
+2025-08-31,Wales,Town and City Centres,104.270838716084
+2025-08-31,West Midlands (England),District or Local Centre,107.884046748086
+2025-08-31,West Midlands (England),Retail Parks,108.593280642365
+2025-08-31,West Midlands (England),Town and City Centres,114.354126243653
+2025-08-31,Yorkshire and The Humber,District or Local Centre,98.6808961670068
+2025-08-31,Yorkshire and The Humber,Retail Parks,108.930131977277
+2025-08-31,Yorkshire and The Humber,Town and City Centres,107.232857211831
+2025-09-07,East (England),District or Local Centre,109.091468619796
+2025-09-07,East (England),Retail Parks,108.770959643908
+2025-09-07,East (England),Town and City Centres,107.20931511017
+2025-09-07,East Midlands (England),District or Local Centre,106.248659967502
+2025-09-07,East Midlands (England),Retail Parks,102.323223047778
+2025-09-07,East Midlands (England),Town and City Centres,105.435972095372
+2025-09-07,London,District or Local Centre,100.16600823155
+2025-09-07,London,Retail Parks,100.980519731226
+2025-09-07,London,Town and City Centres,105.905501575134
+2025-09-07,North East (England),District or Local Centre,96.2727564645047
+2025-09-07,North East (England),Retail Parks,101.164154530951
+2025-09-07,North East (England),Town and City Centres,105.658510403598
+2025-09-07,North West (England),District or Local Centre,94.9023603361022
+2025-09-07,North West (England),Retail Parks,105.535892716487
+2025-09-07,North West (England),Town and City Centres,99.8267681960331
+2025-09-07,Northern Ireland,District or Local Centre,99.455856833527
+2025-09-07,Northern Ireland,Retail Parks,112.533271355922
+2025-09-07,Northern Ireland,Town and City Centres,97.240475030907
+2025-09-07,Scotland,District or Local Centre,98.2727501576987
+2025-09-07,Scotland,Retail Parks,98.7140973210758
+2025-09-07,Scotland,Town and City Centres,101.470017819604
+2025-09-07,South East (England),District or Local Centre,96.8985363230871
+2025-09-07,South East (England),Retail Parks,97.4451492360495
+2025-09-07,South East (England),Town and City Centres,106.706801231264
+2025-09-07,South West (England),District or Local Centre,97.0167501015743
+2025-09-07,South West (England),Retail Parks,103.556917969807
+2025-09-07,South West (England),Town and City Centres,102.371930050277
+2025-09-07,Wales,District or Local Centre,101.955857240674
+2025-09-07,Wales,Retail Parks,105.715359588438
+2025-09-07,Wales,Town and City Centres,96.3768137968629
+2025-09-07,West Midlands (England),District or Local Centre,108.567517418692
+2025-09-07,West Midlands (England),Retail Parks,112.951617603149
+2025-09-07,West Midlands (England),Town and City Centres,104.83688715377
+2025-09-07,Yorkshire and The Humber,District or Local Centre,95.870822212851
+2025-09-07,Yorkshire and The Humber,Retail Parks,102.201682521582
+2025-09-07,Yorkshire and The Humber,Town and City Centres,97.8977140872469
+2025-09-14,East (England),District or Local Centre,110.772001466452
+2025-09-14,East (England),Retail Parks,109.358962804425
+2025-09-14,East (England),Town and City Centres,108.326110186933
+2025-09-14,East Midlands (England),District or Local Centre,107.119885157174
+2025-09-14,East Midlands (England),Retail Parks,102.55611760776
+2025-09-14,East Midlands (England),Town and City Centres,110.19525161996
+2025-09-14,London,District or Local Centre,102.672654583772
+2025-09-14,London,Retail Parks,100.251242987861
+2025-09-14,London,Town and City Centres,102.973932455931
+2025-09-14,North East (England),District or Local Centre,98.042022642178
+2025-09-14,North East (England),Retail Parks,96.5144572256988
+2025-09-14,North East (England),Town and City Centres,108.531477511829
+2025-09-14,North West (England),District or Local Centre,96.3729702193052
+2025-09-14,North West (England),Retail Parks,106.510264963545
+2025-09-14,North West (England),Town and City Centres,102.659790943752
+2025-09-14,Northern Ireland,District or Local Centre,107.04212374522
+2025-09-14,Northern Ireland,Retail Parks,114.492200253443
+2025-09-14,Northern Ireland,Town and City Centres,97.6300902858427
+2025-09-14,Scotland,District or Local Centre,102.459904690721
+2025-09-14,Scotland,Retail Parks,98.8559703304498
+2025-09-14,Scotland,Town and City Centres,107.645180679463
+2025-09-14,South East (England),District or Local Centre,100.708684802054
+2025-09-14,South East (England),Retail Parks,104.153832614626
+2025-09-14,South East (England),Town and City Centres,105.08463588795
+2025-09-14,South West (England),District or Local Centre,99.4113288855143
+2025-09-14,South West (England),Retail Parks,107.618512406687
+2025-09-14,South West (England),Town and City Centres,105.343526796035
+2025-09-14,Wales,District or Local Centre,101.862275554518
+2025-09-14,Wales,Retail Parks,106.795945453905
+2025-09-14,Wales,Town and City Centres,99.6241953738238
+2025-09-14,West Midlands (England),District or Local Centre,110.407655917973
+2025-09-14,West Midlands (England),Retail Parks,112.334651207132
+2025-09-14,West Midlands (England),Town and City Centres,107.225347299214
+2025-09-14,Yorkshire and The Humber,District or Local Centre,98.2238125022996
+2025-09-14,Yorkshire and The Humber,Retail Parks,102.82733101807
+2025-09-14,Yorkshire and The Humber,Town and City Centres,100.366708562867
+2025-09-21,East (England),District or Local Centre,110.260437991103
+2025-09-21,East (England),Retail Parks,108.765709615689
+2025-09-21,East (England),Town and City Centres,106.360234564619
+2025-09-21,East Midlands (England),District or Local Centre,107.105736590696
+2025-09-21,East Midlands (England),Retail Parks,104.976890205519
+2025-09-21,East Midlands (England),Town and City Centres,111.553794553469
+2025-09-21,London,District or Local Centre,108.899557579785
+2025-09-21,London,Retail Parks,104.709125825977
+2025-09-21,London,Town and City Centres,116.169816898187
+2025-09-21,North East (England),District or Local Centre,96.9648029130805
+2025-09-21,North East (England),Retail Parks,97.8348765544523
+2025-09-21,North East (England),Town and City Centres,112.527289071529
+2025-09-21,North West (England),District or Local Centre,95.7291259186184
+2025-09-21,North West (England),Retail Parks,105.626438821683
+2025-09-21,North West (England),Town and City Centres,102.331801824958
+2025-09-21,Northern Ireland,District or Local Centre,112.514269041172
+2025-09-21,Northern Ireland,Retail Parks,108.587745073626
+2025-09-21,Northern Ireland,Town and City Centres,100.712546360469
+2025-09-21,Scotland,District or Local Centre,102.603267107996
+2025-09-21,Scotland,Retail Parks,97.0259037263089
+2025-09-21,Scotland,Town and City Centres,109.697818613326
+2025-09-21,South East (England),District or Local Centre,104.387371194602
+2025-09-21,South East (England),Retail Parks,107.818448089503
+2025-09-21,South East (England),Town and City Centres,106.042333610285
+2025-09-21,South West (England),District or Local Centre,102.88875366081
+2025-09-21,South West (England),Retail Parks,106.159306286265
+2025-09-21,South West (England),Town and City Centres,108.479966548931
+2025-09-21,Wales,District or Local Centre,101.185060272221
+2025-09-21,Wales,Retail Parks,105.155490824808
+2025-09-21,Wales,Town and City Centres,104.334671801684
+2025-09-21,West Midlands (England),District or Local Centre,109.656165199766
+2025-09-21,West Midlands (England),Retail Parks,110.210344170117
+2025-09-21,West Midlands (England),Town and City Centres,107.570507879748
+2025-09-21,Yorkshire and The Humber,District or Local Centre,97.364481061453
+2025-09-21,Yorkshire and The Humber,Retail Parks,102.942005605379
+2025-09-21,Yorkshire and The Humber,Town and City Centres,101.957673935424
+2025-09-28,East (England),District or Local Centre,108.112495796438
+2025-09-28,East (England),Retail Parks,106.13282046391
+2025-09-28,East (England),Town and City Centres,105.251723200495
+2025-09-28,East Midlands (England),District or Local Centre,107.705418139115
+2025-09-28,East Midlands (England),Retail Parks,103.041869118581
+2025-09-28,East Midlands (England),Town and City Centres,113.340531534789
+2025-09-28,London,District or Local Centre,107.018912544627
+2025-09-28,London,Retail Parks,101.342298194111
+2025-09-28,London,Town and City Centres,115.667421370566
+2025-09-28,North East (England),District or Local Centre,96.4641567394251
+2025-09-28,North East (England),Retail Parks,96.6383034523957
+2025-09-28,North East (England),Town and City Centres,114.000816614147
+2025-09-28,North West (England),District or Local Centre,97.2216960084791
+2025-09-28,North West (England),Retail Parks,102.130397609583
+2025-09-28,North West (England),Town and City Centres,105.783318339545
+2025-09-28,Northern Ireland,District or Local Centre,110.108367928826
+2025-09-28,Northern Ireland,Retail Parks,106.302328026517
+2025-09-28,Northern Ireland,Town and City Centres,97.1475667778069
+2025-09-28,Scotland,District or Local Centre,101.632290464893
+2025-09-28,Scotland,Retail Parks,95.3281884530605
+2025-09-28,Scotland,Town and City Centres,107.426692608071
+2025-09-28,South East (England),District or Local Centre,102.413187871145
+2025-09-28,South East (England),Retail Parks,102.590052735261
+2025-09-28,South East (England),Town and City Centres,105.484396895694
+2025-09-28,South West (England),District or Local Centre,100.18117907037
+2025-09-28,South West (England),Retail Parks,102.394499534895
+2025-09-28,South West (England),Town and City Centres,104.993335919894
+2025-09-28,Wales,District or Local Centre,104.692986926348
+2025-09-28,Wales,Retail Parks,102.735918126045
+2025-09-28,Wales,Town and City Centres,105.435032610601
+2025-09-28,West Midlands (England),District or Local Centre,108.833384239363
+2025-09-28,West Midlands (England),Retail Parks,108.41970263299
+2025-09-28,West Midlands (England),Town and City Centres,110.025787027835
+2025-09-28,Yorkshire and The Humber,District or Local Centre,98.1120180456065
+2025-09-28,Yorkshire and The Humber,Retail Parks,99.8345850850127
+2025-09-28,Yorkshire and The Humber,Town and City Centres,105.396588808263
+2025-10-05,East (England),District or Local Centre,109.566905990957
+2025-10-05,East (England),Retail Parks,111.540349529379
+2025-10-05,East (England),Town and City Centres,107.261653112756
+2025-10-05,East Midlands (England),District or Local Centre,108.062397354871
+2025-10-05,East Midlands (England),Retail Parks,105.861889533452
+2025-10-05,East Midlands (England),Town and City Centres,111.642352867903
+2025-10-05,London,District or Local Centre,108.111483890451
+2025-10-05,London,Retail Parks,104.318748275118
+2025-10-05,London,Town and City Centres,114.3520605208
+2025-10-05,North East (England),District or Local Centre,96.4056293826313
+2025-10-05,North East (England),Retail Parks,99.9384411402595
+2025-10-05,North East (England),Town and City Centres,111.73701731683
+2025-10-05,North West (England),District or Local Centre,95.8005569204937
+2025-10-05,North West (England),Retail Parks,105.795511637578
+2025-10-05,North West (England),Town and City Centres,100.596538576875
+2025-10-05,Northern Ireland,District or Local Centre,108.178528100413
+2025-10-05,Northern Ireland,Retail Parks,106.949770628241
+2025-10-05,Northern Ireland,Town and City Centres,93.3473195219721
+2025-10-05,Scotland,District or Local Centre,99.8900726142793
+2025-10-05,Scotland,Retail Parks,96.5840978447681
+2025-10-05,Scotland,Town and City Centres,103.023759914339
+2025-10-05,South East (England),District or Local Centre,104.659584979542
+2025-10-05,South East (England),Retail Parks,106.64166424089
+2025-10-05,South East (England),Town and City Centres,107.120607896036
+2025-10-05,South West (England),District or Local Centre,101.402368288975
+2025-10-05,South West (England),Retail Parks,107.192567117298
+2025-10-05,South West (England),Town and City Centres,102.856809724933
+2025-10-05,Wales,District or Local Centre,102.546997000753
+2025-10-05,Wales,Retail Parks,105.695783757542
+2025-10-05,Wales,Town and City Centres,102.259589907888
+2025-10-05,West Midlands (England),District or Local Centre,109.860879381488
+2025-10-05,West Midlands (England),Retail Parks,109.961219255108
+2025-10-05,West Midlands (England),Town and City Centres,108.570239326941
+2025-10-05,Yorkshire and The Humber,District or Local Centre,98.726179997566
+2025-10-05,Yorkshire and The Humber,Retail Parks,102.72002502594
+2025-10-05,Yorkshire and The Humber,Town and City Centres,101.354539975049
+2025-10-12,East (England),District or Local Centre,110.42813447474
+2025-10-12,East (England),Retail Parks,112.413604223123
+2025-10-12,East (England),Town and City Centres,106.578623352388
+2025-10-12,East Midlands (England),District or Local Centre,109.324340649593
+2025-10-12,East Midlands (England),Retail Parks,102.119606661051
+2025-10-12,East Midlands (England),Town and City Centres,111.883698603941
+2025-10-12,London,District or Local Centre,108.396527708932
+2025-10-12,London,Retail Parks,103.796814919572
+2025-10-12,London,Town and City Centres,115.699537979638
+2025-10-12,North East (England),District or Local Centre,98.8922511361425
+2025-10-12,North East (England),Retail Parks,98.3994696467469
+2025-10-12,North East (England),Town and City Centres,111.020833539133
+2025-10-12,North West (England),District or Local Centre,98.6368020726574
+2025-10-12,North West (England),Retail Parks,107.475021695007
+2025-10-12,North West (England),Town and City Centres,105.695765325794
+2025-10-12,Northern Ireland,District or Local Centre,109.048747651687
+2025-10-12,Northern Ireland,Retail Parks,105.599548450288
+2025-10-12,Northern Ireland,Town and City Centres,99.7235230210167
+2025-10-12,Scotland,District or Local Centre,101.735317015612
+2025-10-12,Scotland,Retail Parks,96.1765700057606
+2025-10-12,Scotland,Town and City Centres,105.361670734938
+2025-10-12,South East (England),District or Local Centre,105.15080840738
+2025-10-12,South East (England),Retail Parks,104.660425086369
+2025-10-12,South East (England),Town and City Centres,107.038278737144
+2025-10-12,South West (England),District or Local Centre,101.894612795232
+2025-10-12,South West (England),Retail Parks,106.456093971775
+2025-10-12,South West (England),Town and City Centres,102.382785565381
+2025-10-12,Wales,District or Local Centre,103.374407354594
+2025-10-12,Wales,Retail Parks,104.43705783092
+2025-10-12,Wales,Town and City Centres,102.56963632366
+2025-10-12,West Midlands (England),District or Local Centre,110.818719378715
+2025-10-12,West Midlands (England),Retail Parks,109.695006349538
+2025-10-12,West Midlands (England),Town and City Centres,108.733669244235
+2025-10-12,Yorkshire and The Humber,District or Local Centre,100.867256111194
+2025-10-12,Yorkshire and The Humber,Retail Parks,100.182965976695
+2025-10-12,Yorkshire and The Humber,Town and City Centres,103.387440173316
+2025-10-19,East (England),District or Local Centre,110.73765936741
+2025-10-19,East (England),Retail Parks,112.491479641703
+2025-10-19,East (England),Town and City Centres,105.705444733705
+2025-10-19,East Midlands (England),District or Local Centre,109.630167355774
+2025-10-19,East Midlands (England),Retail Parks,100.444096655235
+2025-10-19,East Midlands (England),Town and City Centres,109.61572990298
+2025-10-19,London,District or Local Centre,117.069718626
+2025-10-19,London,Retail Parks,105.683639748728
+2025-10-19,London,Town and City Centres,120.093832933769
+2025-10-19,North East (England),District or Local Centre,99.2877062496144
+2025-10-19,North East (England),Retail Parks,97.2921386786336
+2025-10-19,North East (England),Town and City Centres,109.544013197538
+2025-10-19,North West (England),District or Local Centre,98.240311748059
+2025-10-19,North West (England),Retail Parks,105.496629361137
+2025-10-19,North West (England),Town and City Centres,104.89895257679
+2025-10-19,Northern Ireland,District or Local Centre,107.871391788199
+2025-10-19,Northern Ireland,Retail Parks,105.804295255961
+2025-10-19,Northern Ireland,Town and City Centres,96.8913198216761
+2025-10-19,Scotland,District or Local Centre,99.8929884600544
+2025-10-19,Scotland,Retail Parks,98.0513884987646
+2025-10-19,Scotland,Town and City Centres,105.746015135827
+2025-10-19,South East (England),District or Local Centre,105.213302161524
+2025-10-19,South East (England),Retail Parks,102.742368957277
+2025-10-19,South East (England),Town and City Centres,105.627878684419
+2025-10-19,South West (England),District or Local Centre,102.257246703203
+2025-10-19,South West (England),Retail Parks,105.906487146757
+2025-10-19,South West (England),Town and City Centres,100.663593617761
+2025-10-19,Wales,District or Local Centre,101.450980755511
+2025-10-19,Wales,Retail Parks,105.253369979289
+2025-10-19,Wales,Town and City Centres,100.576625539922
+2025-10-19,West Midlands (England),District or Local Centre,112.530339230366
+2025-10-19,West Midlands (England),Retail Parks,107.937641425606
+2025-10-19,West Midlands (England),Town and City Centres,108.169325311081
+2025-10-19,Yorkshire and The Humber,District or Local Centre,98.7353782756483
+2025-10-19,Yorkshire and The Humber,Retail Parks,99.9155192655178
+2025-10-19,Yorkshire and The Humber,Town and City Centres,101.850986585429
+2025-10-26,East (England),District or Local Centre,105.192971376529
+2025-10-26,East (England),Retail Parks,110.608469520524
+2025-10-26,East (England),Town and City Centres,102.309122551504
+2025-10-26,East Midlands (England),District or Local Centre,105.194591764881
+2025-10-26,East Midlands (England),Retail Parks,101.239930637346
+2025-10-26,East Midlands (England),Town and City Centres,105.509932885449
+2025-10-26,London,District or Local Centre,114.3779387293
+2025-10-26,London,Retail Parks,103.711732632846
+2025-10-26,London,Town and City Centres,120.064010368203
+2025-10-26,North East (England),District or Local Centre,94.2519808346634
+2025-10-26,North East (England),Retail Parks,96.9570253593362
+2025-10-26,North East (England),Town and City Centres,108.002983275874
+2025-10-26,North West (England),District or Local Centre,93.7107174737364
+2025-10-26,North West (England),Retail Parks,104.433313594817
+2025-10-26,North West (England),Town and City Centres,102.172492824401
+2025-10-26,Northern Ireland,District or Local Centre,106.888555589113
+2025-10-26,Northern Ireland,Retail Parks,112.411530012008
+2025-10-26,Northern Ireland,Town and City Centres,93.7324392162739
+2025-10-26,Scotland,District or Local Centre,100.323075711879
+2025-10-26,Scotland,Retail Parks,96.448890010331
+2025-10-26,Scotland,Town and City Centres,106.6005069454
+2025-10-26,South East (England),District or Local Centre,101.633141957941
+2025-10-26,South East (England),Retail Parks,103.589698459011
+2025-10-26,South East (England),Town and City Centres,100.575115633573
+2025-10-26,South West (England),District or Local Centre,98.8294600293784
+2025-10-26,South West (England),Retail Parks,105.106809216357
+2025-10-26,South West (England),Town and City Centres,99.1852332830093
+2025-10-26,Wales,District or Local Centre,98.6917082843033
+2025-10-26,Wales,Retail Parks,108.354181593238
+2025-10-26,Wales,Town and City Centres,99.4093919746613
+2025-10-26,West Midlands (England),District or Local Centre,109.089440476245
+2025-10-26,West Midlands (England),Retail Parks,109.176970425185
+2025-10-26,West Midlands (England),Town and City Centres,106.528642157003
+2025-10-26,Yorkshire and The Humber,District or Local Centre,93.6214894417919
+2025-10-26,Yorkshire and The Humber,Retail Parks,97.2402328724021
+2025-10-26,Yorkshire and The Humber,Town and City Centres,100.334780231846
+2025-11-02,East (England),District or Local Centre,101.637003121117
+2025-11-02,East (England),Retail Parks,110.661844807416
+2025-11-02,East (England),Town and City Centres,103.890558600866
+2025-11-02,East Midlands (England),District or Local Centre,103.813474006362
+2025-11-02,East Midlands (England),Retail Parks,105.594393495987
+2025-11-02,East Midlands (England),Town and City Centres,114.168697749986
+2025-11-02,London,District or Local Centre,112.059646755663
+2025-11-02,London,Retail Parks,101.121370239503
+2025-11-02,London,Town and City Centres,124.878552244438
+2025-11-02,North East (England),District or Local Centre,92.7184059046194
+2025-11-02,North East (England),Retail Parks,102.832436055279
+2025-11-02,North East (England),Town and City Centres,116.036589582243
+2025-11-02,North West (England),District or Local Centre,92.494459874238
+2025-11-02,North West (England),Retail Parks,103.111180200371
+2025-11-02,North West (England),Town and City Centres,111.642141112967
+2025-11-02,Northern Ireland,District or Local Centre,105.526917938296
+2025-11-02,Northern Ireland,Retail Parks,116.268517135094
+2025-11-02,Northern Ireland,Town and City Centres,101.749522346683
+2025-11-02,Scotland,District or Local Centre,103.073690226377
+2025-11-02,Scotland,Retail Parks,97.347736458983
+2025-11-02,Scotland,Town and City Centres,112.465186756438
+2025-11-02,South East (England),District or Local Centre,99.8895099166609
+2025-11-02,South East (England),Retail Parks,102.66226190718
+2025-11-02,South East (England),Town and City Centres,101.857159989757
+2025-11-02,South West (England),District or Local Centre,98.6378018042531
+2025-11-02,South West (England),Retail Parks,105.099939131044
+2025-11-02,South West (England),Town and City Centres,103.333246221175
+2025-11-02,Wales,District or Local Centre,98.9139891649085
+2025-11-02,Wales,Retail Parks,113.097405419373
+2025-11-02,Wales,Town and City Centres,110.311677705738
+2025-11-02,West Midlands (England),District or Local Centre,104.925828716364
+2025-11-02,West Midlands (England),Retail Parks,112.335550575056
+2025-11-02,West Midlands (England),Town and City Centres,115.09339126016
+2025-11-02,Yorkshire and The Humber,District or Local Centre,92.0475225499325
+2025-11-02,Yorkshire and The Humber,Retail Parks,98.0985923818202
+2025-11-02,Yorkshire and The Humber,Town and City Centres,106.367287945264
+2025-11-09,East (England),District or Local Centre,107.762830788004
+2025-11-09,East (England),Retail Parks,111.453724063767
+2025-11-09,East (England),Town and City Centres,105.604910584853
+2025-11-09,East Midlands (England),District or Local Centre,104.404992920275
+2025-11-09,East Midlands (England),Retail Parks,101.214644942262
+2025-11-09,East Midlands (England),Town and City Centres,106.784296761831
+2025-11-09,London,District or Local Centre,114.426830991046
+2025-11-09,London,Retail Parks,106.053997938006
+2025-11-09,London,Town and City Centres,120.712132278481
+2025-11-09,North East (England),District or Local Centre,94.3500537028044
+2025-11-09,North East (England),Retail Parks,96.9242425346223
+2025-11-09,North East (England),Town and City Centres,107.758492951764
+2025-11-09,North West (England),District or Local Centre,94.5758530876654
+2025-11-09,North West (England),Retail Parks,104.273856294517
+2025-11-09,North West (England),Town and City Centres,102.59124791158
+2025-11-09,Northern Ireland,District or Local Centre,107.497709275005
+2025-11-09,Northern Ireland,Retail Parks,107.785358943285
+2025-11-09,Northern Ireland,Town and City Centres,96.1990034840595
+2025-11-09,Scotland,District or Local Centre,100.599595086217
+2025-11-09,Scotland,Retail Parks,97.2163372959385
+2025-11-09,Scotland,Town and City Centres,102.473559183951
+2025-11-09,South East (England),District or Local Centre,103.466010576083
+2025-11-09,South East (England),Retail Parks,104.309533641576
+2025-11-09,South East (England),Town and City Centres,104.918032786885
+2025-11-09,South West (England),District or Local Centre,99.6581405567189
+2025-11-09,South West (England),Retail Parks,107.930414279885
+2025-11-09,South West (England),Town and City Centres,98.3075447840255
+2025-11-09,Wales,District or Local Centre,94.5009126539235
+2025-11-09,Wales,Retail Parks,106.514053489
+2025-11-09,Wales,Town and City Centres,97.1093744458934
+2025-11-09,West Midlands (England),District or Local Centre,107.234586101281
+2025-11-09,West Midlands (England),Retail Parks,107.504146086131
+2025-11-09,West Midlands (England),Town and City Centres,108.402979020961
+2025-11-09,Yorkshire and The Humber,District or Local Centre,94.7351886496079
+2025-11-09,Yorkshire and The Humber,Retail Parks,98.9606778101211
+2025-11-09,Yorkshire and The Humber,Town and City Centres,99.9399591628859

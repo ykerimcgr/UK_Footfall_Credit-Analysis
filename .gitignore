@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv
+
+# Will add soon.
+requirements.txt
+
+# Local Test
+gr.py
